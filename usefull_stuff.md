@@ -6,22 +6,24 @@ example: `db.users.find({username:'greg'}).pretty()`
 
 ## Patch to show actual template exceptions
 
-    diff --git packages/spacebars/spacebars-runtime.js packages/spacebars/spacebars-runtime.js
-    index c79b1fc..413e29d 100644
-    --- packages/spacebars/spacebars-runtime.js
-    +++ packages/spacebars/spacebars-runtime.js
-    @@ -131,8 +131,12 @@ Spacebars.call = function (value/*, args*/) {
-           var arg = arguments[i];
-           newArgs[i-1] = (typeof arg === 'function' ? arg() : arg);
-         }
-    -
-    -    return value.apply(null, newArgs);
-    +       try {
-    +               return value.apply(null, newArgs);
-    +       } catch (shit) {
-    +               console.log(shit)
-    +       }
-    +       return null
-       } else {
-         if (arguments.length > 1)
-           throw new Error("Can't call non-function: " + value);
+```
+diff --git packages/spacebars/spacebars-runtime.js packages/spacebars/spacebars-runtime.js
+index c79b1fc..413e29d 100644
+--- packages/spacebars/spacebars-runtime.js
++++ packages/spacebars/spacebars-runtime.js
+@@ -131,8 +131,12 @@ Spacebars.call = function (value/*, args*/) {
+       var arg = arguments[i];
+       newArgs[i-1] = (typeof arg === 'function' ? arg() : arg);
+     }
+-
+-    return value.apply(null, newArgs);
++       try {
++               return value.apply(null, newArgs);
++       } catch (shit) {
++               console.log(shit)
++       }
++       return null
+   } else {
+     if (arguments.length > 1)
+       throw new Error("Can't call non-function: " + value);
+```
