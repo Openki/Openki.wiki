@@ -1,1 +1,0 @@
-![](C:\Users\dana jovanovic\Documents\schuel.ch\datamodel.bmp)
