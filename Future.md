@@ -1,0 +1,1 @@
+![centralized-vs-decentralized-717](https://cloud.githubusercontent.com/assets/4281072/5188976/5c34bade-74da-11e4-8dcf-9f005d91b593.jpg)
