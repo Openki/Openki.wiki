@@ -1,5 +1,7 @@
-`meteor mongo`
-example: `db.users.find({username:'greg'}).pretty()`
+
+## How to use the Mongo-shell
+`meteor mongo`  
+`db.users.find({username:'greg'}).pretty()`
 
 
 
