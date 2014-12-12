@@ -6,7 +6,7 @@ this step is only nessecary if you made changes or new terms in the english sour
 - ...
 
 == How to Translate ==
-- navigate browser to http://[schuel-dir]/translation
+- navigate browser to http://[schuel-dir]/translation  (logged in)
 - type/select langage you want to translate into
 - translate some lines
 - klick: back to Translation Summary (done)
