@@ -6,4 +6,4 @@ The full projects documentation is found here: [Schuel.ch](http://news.schuel.ch
 * [[Usefull_stuff]]
 
   
-<span class="octicon octicon-star"></span> Star us if you like the idea.
+<span class="octicon octicon-star"></span> Star us if you star us
