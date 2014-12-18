@@ -4,6 +4,3 @@ The full projects documentation is found here: [Schuel.ch](http://news.schuel.ch
 * [[Tech-documentation]]
 * [[How-to]]
 * [[Usefull_stuff]]
-
-  
-<span class="octicon octicon-star"></span> Star us if you star us
