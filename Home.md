@@ -2,5 +2,5 @@
 The full projects documentation is found here: [Schuel.ch](http://news.schuel.ch)
 
 * [[Tech-documentation]]
-* [[How-to]]
+* [[How-tos]]
 * [[Usefull_stuff]]
