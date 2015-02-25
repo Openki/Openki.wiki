@@ -6,7 +6,8 @@ in project-dir:
     bin/restore-local openki_nachhaltigkeitswoche_ch
 
 (don't mess with system.user collection)  
-manual editing example:
+
+#### manual editing example:
 
     meteor mongo openki-test.nachhaltigkeitswoche.ch
     db.Regions.remove({name: { $ne: "Zürich"}})
