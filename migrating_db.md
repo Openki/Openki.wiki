@@ -1,4 +1,6 @@
 #### Dump db
+in project-dir:
+
     bin/dump-remote openki.nachhaltigkeitswoche.ch
     bin/restore-remote openki-test.nachhaltigkeitswoche.ch openki_nachhaltigkeitswoche_ch
     bin/restore-local openki_nachhaltigkeitswoche_ch
