@@ -1,4 +1,5 @@
 #### Dump db
+(install mongodb-clients)
 in project-dir:
 
     bin/dump-remote openki.nachhaltigkeitswoche.ch
