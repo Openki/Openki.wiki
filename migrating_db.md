@@ -1,12 +1,12 @@
 #### Dump db
-(install mongodb-clients)
-in project-dir:
+did you install mongodb-clients? if not, do so.  
+run in project-dir:
 
     bin/dump-remote openki.nachhaltigkeitswoche.ch
     bin/restore-remote openki-test.nachhaltigkeitswoche.ch openki_nachhaltigkeitswoche_ch
     bin/restore-local openki_nachhaltigkeitswoche_ch
 
-(don't mess with system.user collection)  
+(ps: don't mess with system.user collection. in our script we just delete it)  
 
 #### manual editing example:
 
