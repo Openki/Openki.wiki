@@ -2,8 +2,7 @@
 * [[Translations]] i18
 
 #### Testing
-* [[general infos]]
-* [[config_files]]
+* [[general testing infos]]
 
 #### productive live
 * [[remotely_resetting_db]]
