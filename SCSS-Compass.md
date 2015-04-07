@@ -1,3 +1,7 @@
+**This is old documentation and shouldn't be linked anymore**
+
+***
+
 ### Compass, or how to work on stylesheets
 - install ruby
 - `gem install compass`
