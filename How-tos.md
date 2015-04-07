@@ -2,13 +2,13 @@
 * [[Translations]] i18
 
 #### Testing
-* [[general testing infos]]
+* [[General testing infos]]
 
-#### productive / live
-* [[remotely_resetting_db]]
-* [[migrating_db]]
-* [[config_files]]
+#### Productive / live
+* [[Remotely_resetting_db]]
+* [[Migrating_db]]
+* [[Config_files]]
 
-#### views
+#### Views
 * [[InfoScreen]] kiosk
 * [[iframe]]
