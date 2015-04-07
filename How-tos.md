@@ -1,14 +1,14 @@
-* [[SCSS/Compass]]  (old)
+
 * [[Translations]] i18
 
 #### Testing
 * [[general testing infos]]
 
-#### productive live
+#### productive / live
 * [[remotely_resetting_db]]
 * [[migrating_db]]
 * [[config_files]]
 
 #### views
-* [[InfoScreen]]
+* [[InfoScreen]] kiosk
 * [[iframe]]
