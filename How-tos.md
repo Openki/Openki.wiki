@@ -3,13 +3,15 @@
 
 #### Testing
 * [[General testing infos]]
+* [[Remotely_resetting_db]]   (deployed to meteor.com)
+* [[Migrating_db]]  (deployed to meteor.com)
+
+
 
 #### Productive / live
-* [[Remotely_resetting_db]]
-* [[Migrating_db]]
+* [[Deploying using Meteor-up|deploy_using_mup]]
 * [[Config_files]]
-* [[deploy_using_mup]]
 
 #### Views
-* [[InfoScreen]] kiosk
+* [[InfoScreen]] (kiosk-view)
 * [[iframe]]
