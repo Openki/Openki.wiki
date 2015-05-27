@@ -1,3 +1,5 @@
+semi-deprecated
+
 Note: The `server/config.js`-file is used to select which of the test-data you want to load. Comment out this part for productive mode.
 
 
