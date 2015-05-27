@@ -1,13 +1,15 @@
-=== Setup and initialize
-* 'npm install -g mup'
-* create ssh key to login without passwort as root
-* edit config (change local path to your privat key and project)
+deploy using [Mup](https://github.com/arunoda/meteor-up)
 
-=== Deploy
-* 'mup deploy'
+### Setup and initialize
+* `npm install -g mup`
+* create ssh key in order to login as root without password
+* edit config (change local path to your _privat key_ and _project folder_)
+
+### Deploy
+* `mup deploy`
 
 
-=== changing settings
-* edit your private settings.json file (examples provided in source)
-* if using [Mup](https://github.com/arunoda/meteor-up): 'mup reconfig' reconfigures the server and restarts it
+### Changing settings
+* edit your private `settings.json` file (examples provided in source)
+* `mup reconfig` reconfigures the server and restarts it
 
