@@ -9,5 +9,5 @@
 - upcomming: you can set a language.
 
 #### New 
-kiosk/events/?location=bar&room=hall
-kiosk/events/?group=foo
+- `kiosk/events/?location=bar&room=hall`
+- `kiosk/events/?group=foo`
