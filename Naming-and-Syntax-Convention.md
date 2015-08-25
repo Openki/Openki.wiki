@@ -6,7 +6,7 @@ Type 			|Format					|Example1		|Example2
 **Handlebars.Helpers**	|camelCase
 **Messageformat-keys** 	|context.nearerContext.shortenedText	|		|
 **CSS-Class**		|underline				|event_detail_descr	|kiosk_events_ongoing
-**CSS-Class for event-handlers**|hyphen in front and camelCase	|class="button -deleteComment"		|
+**CSS-Class for event-handlers**|hyphen in front and camelCase	|class="button_delete -deleteComment"		|
 
 - Indent using tabs.
 - Use feature-branches: develop new features in dedicated branches.
