@@ -1,9 +1,4 @@
-For i18n we use the Pakage [https://github.com/gadicc/meteor-messageformat](meteor-messageformat) from Gadi Cohen.
-
-#### How to extract original strings out of the source
-this step is only nessecary if you made changes or new terms in the english source
-- install mf_extract
-- ...not working at the moment
+For i18n we use the Pakage [meteor-messageformat](https://github.com/gadicc/meteor-messageformat) from Gadi Cohen.
 
 #### How to Translate
 - navigate browser to `http://[hmmm-dir]/translation`  (logged in!)
