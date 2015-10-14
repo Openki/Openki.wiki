@@ -1,6 +1,8 @@
 #### Options
-- you can filter by Location and Room (Groups is upcomming). use `ALL` or none as a whitespace.
-`http://localhost:3000/banner/events/ETH/ALL/?count=3&lg=zh_TW`
+- you can filter by Location Room and Groups
+
+`http://localhost:3000/banner/events/?count=3&lg=zh_TW&group=H1i83h&location=249Znl1`
+
 - you can set max number of results and a language. 
     - Count is set to 5 if not defined (loading 10 events and showing half of them)
     - Language default is set by browser.
