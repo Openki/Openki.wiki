@@ -14,4 +14,4 @@
 
 #### Views
 * [[InfoScreen]] (kiosk-view)
-* [[banner]]
+* [[banner]]  embeding/iframe...
