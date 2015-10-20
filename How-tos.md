@@ -1,5 +1,5 @@
 
-* [[Translations]] i18
+* [[Translations]]  (i18n)
 
 #### Testing
 * [[General testing infos]]
