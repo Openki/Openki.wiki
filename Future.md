@@ -1,4 +1,4 @@
-One Central instance/entity, Runing on one Server vs Distributed data and dedicated exchange protocol
+One Central instance/entity, Runing on one Server vs Distributed data and dedicated exchange protocol.  
 Let's see the current project as a prototype for the basic social functions.
 
                NOW    ----------->     THEN     ---------->    FUTURE   
