@@ -1,15 +1,16 @@
-#### Options
-- you can filter by location, room and groups
+#### Options, Filters
+- you can filter by location, room and groups:
 
-http://localhost:3000/banner/events/?**group**=l1i83h&**location**=249znl1`
+   `http://localhost:3000/banner/events/?group=l1i83h&location=249znl1`
 
-- you can set max. number of results and a language.
+- you can additionally set number of results and a language:
 
-.../banner/events/?**count**=3&**lg**=zh_TW`
+   `.../banner/events/?count=3&lg=zh_TW`
+
   - default is 5 (loading double events and showing half of them)
   - Language default is set by browser.
 
-embed example:
+#### embed example:
 ```
 <!DOCTYPE html>
 <html>
