@@ -21,3 +21,6 @@
 </body>
 </html>
 ```
+
+
+how to display "please enabele javascript" if frame is not displayed?
