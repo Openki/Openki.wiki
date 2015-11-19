@@ -1,3 +1,3 @@
 * [[Data model]]
 * [[Naming and Syntax Convention]]
-* [[Future]] thoughts about further development 
+* [[Future]] - thoughts about further development 
