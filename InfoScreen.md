@@ -7,4 +7,4 @@ The infoscreen-mode is showing ongoing and upcoming Events. We use it on touch-s
   - Only Rooms are displayed
 - `kiosk/events/?group=foo_id`  ex: http://localhost:3000/kiosk/events/?group=90aa41f3
   - the group logo and Name is shown instead of "Openki"
-
+- `kiosk/events/?lg=el`  select langage
