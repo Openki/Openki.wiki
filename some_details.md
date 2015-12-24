@@ -1,0 +1,1 @@
+Show introduction gets sored in local storage (cookie)
