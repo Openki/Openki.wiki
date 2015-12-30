@@ -9,6 +9,7 @@ Type 			|Format					|Example1		|Example2
 **CSS-Class for event-handlers**|hyphen in front and camelCase	|class="button_delete -deleteComment"		|
 
 - Indent using tabs.
+- use American English for variable naming and UI-text.
 - Use feature-branches: develop new features in dedicated branches.
 - Delete code, don't comment it, we have version-control.
 - Use descriptive variable-names and explain non-obvious code with comments.
