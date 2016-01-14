@@ -15,4 +15,4 @@ deploy using [Mup](https://github.com/arunoda/meteor-up)
 
 
 ### show Versions on deployed Page
-* type ´sh bin/install-hooks´ in project directory
+* type `sh bin/install-hooks` in project directory
