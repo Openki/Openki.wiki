@@ -13,3 +13,6 @@ deploy using [Mup](https://github.com/arunoda/meteor-up)
 * edit your private `settings.json` file (examples provided in source)
 * `mup reconfig` reconfigures the server and restarts it
 
+
+### show Versions on deployed Page
+* type ´sh bin/install-hooks´ in project directory
