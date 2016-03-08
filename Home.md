@@ -3,5 +3,5 @@ The full projects documentation is found here: [Openki.net](http://openki.net)
 
 * [[Tech-documentation]]  (the abstract layer)
 * [[How-tos]]             (practical infos for admins and coders)
-* [[Organisation]]        (for Project-collaboration)
+* [[Organisation]]        (for project-collaboration)
 * [[Usefull_stuff]]       (miscellaneous)
