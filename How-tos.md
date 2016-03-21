@@ -1,13 +1,15 @@
 #### for Coders
 
-* [[Usefull_stuff]]
+
+* [[General testing infos]]
+
+* [[Usefull_stuff]]  
 
 ----
 
 * [[Translations]]  (i18n)
 
-#### Testing
-* [[General testing infos]]
+
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating_db]]  (deployed to meteor.com)
 
