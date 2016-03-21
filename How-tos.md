@@ -1,3 +1,8 @@
+#### for Coders
+
+* [[Usefull_stuff]]
+
+----
 
 * [[Translations]]  (i18n)
 
