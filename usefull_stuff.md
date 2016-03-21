@@ -1,12 +1,17 @@
+reset db:
+`$ meteor reset && meteor --settings settings.dev.json`
 
-## How to use the Mongo-shell
+you might use mongoDB-ui [robomongo](https://robomongo.org/) or similar gui regularly
+
+
+##### How to use the Mongo-shell
 `meteor mongo`  
 `db.users.find({username:'greg'}).pretty()`
 
 
 
 
-## Patch to show actual template exceptions
+##### Patch to show actual template exceptions
 
 ```
 diff --git packages/spacebars/spacebars-runtime.js packages/spacebars/spacebars-runtime.js
