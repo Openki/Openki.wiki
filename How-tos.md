@@ -10,15 +10,18 @@
 * [[Translations]]  (i18n)
 
 
+
+----
+#### for Sysadmins
+
+
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating_db]]  (deployed to meteor.com)
 
-
-
-#### Productive / live
+### Productive / live
 * [[Deploying using Meteor-up|deploy_using_mup]]
 * [[Config_files]]
 
-#### Views
+### Views
 * [[InfoScreen]] (kiosk-view)
 * [[banner]]  (embeding,iframe...)
