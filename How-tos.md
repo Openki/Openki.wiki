@@ -1,20 +1,10 @@
 ## for Coders
 
-
 * [[General testing infos]]
-
+* [[Naming and Syntax Convention]]
 * [[Usefull_stuff]]  
 
-----
-
-* [[Translations]]  (i18n)
-
-
-
-----
 ## for Sysadmins
-
-
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating_db]]  (deployed to meteor.com)
 
@@ -25,3 +15,6 @@
 #### Views
 * [[InfoScreen]] (kiosk-view)
 * [[banner]]  (embeding,iframe...)
+
+#### Translation
+* [[Translations]]  (i18n)
