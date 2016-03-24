@@ -1,9 +1,6 @@
 <span class="octicon octicon-book"></span>This Wiki is for **technical documentation**.  
 The full projects documentation is found here: [Openki.net](http://openki.net)
 
-----
-
-Please don't hesitate to propose features, tell what should be enhanced, and report bugs in the [[Issues]]
 
 ## More infos for coders
 
