@@ -1,4 +1,5 @@
-For i18n we use the Pakage [meteor-messageformat](https://github.com/gadicc/meteor-messageformat) from Gadi Cohen.
+Every logged-in user can contribute in any language  
+Please only translate on https://alpha.openki.net -> https://openki.net
 
 #### How to Translate
 - navigate browser to `http://[hmmm-dir]/translation`  (logged in!)
