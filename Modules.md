@@ -1,25 +1,24 @@
+Here is the behaviour some Plugins explained. If they are 3rd party packages
+
 ### Introduction
-
-Show introduction always appears until closing, which gets stored in local storage (cookie)
-
+"Show introduction" is shown allways until closing, which gets stored in local storage (cookie)  
+It reopens when clicking on Openki-icon
 
 ### Language selection
-
-language is selected by userragent  
-If loged in, and language get switched language is stored in user-seetings. 
+The default language is selected by user-agent  
+When user is logged in, and switches language, it is stored in user-seetings.
+- then language switches automatically if user loges in
 - emails can be sent in users lang.
-- language switches if user loges in
-
 
 ### Translations
-
-we use gaddicohen:messageformat. Every logged-in user can contribute in any language
-
+For i18n we use the Pakage [meteor-messageformat](https://github.com/gadicc/meteor-messageformat) from Gadi Cohen.  
+Every logged-in user can contribute in any language
 
 ### Editor
-
-medium editor, escaped html
-
+We use [medium editor](https://github.com/yabwe/medium-editor), escaped html
 
 ### Comments
 Can be done by everyone without logging-in. One can answer a comment. One can not Reply an Answer
+
+### GeoIp
+Region is selected by origin of IP
