@@ -1,17 +1,16 @@
-reset db:
-`$ meteor reset && meteor --settings settings.dev.json`
+### working with the mongo-db
 
+- reset db: `$ meteor reset && meteor --settings settings.dev.json`
+- you might use some mongo-db-UI. We use [robomongo](https://robomongo.org/) regularly.
+- Ctrl-Shift-M shows the Minimongo of the client (if packageXY present)
 
-#### Mongo DB
-you might use mongoDB-ui [robomongo](https://robomongo.org/) or similar gui regularly
-
-
-##### How to use the Mongo-shell
+##### Mongo-shell
 `meteor mongo`  
 `db.users.find({username:'greg'}).pretty()`
 
 
-
+### find bugs
+- chrome often works better than firefox
 
 ##### Patch to show actual template exceptions
 
