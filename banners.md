@@ -1,3 +1,7 @@
+#### Styles:
+- Upcomming events `.../frame/events`
+- Calendar `.../frame/calendar`
+
 #### Options, Filters
 - you can filter by location, room and groups:
 
