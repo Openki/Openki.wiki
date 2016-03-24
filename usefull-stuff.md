@@ -1,4 +1,4 @@
-### working with the mongo-db
+## working with mongo-db
 
 - reset db: `$ meteor reset && meteor --settings settings.dev.json`
 - you might use some mongo-db-UI. We use [robomongo](https://robomongo.org/) regularly.
@@ -9,7 +9,7 @@
 `db.users.find({username:'greg'}).pretty()`
 
 
-### find bugs
+## find bugs
 - chrome often works better than firefox
 
 ##### Patch to show actual template exceptions
