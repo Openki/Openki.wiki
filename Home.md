@@ -1,6 +1,7 @@
 <span class="octicon octicon-book"></span>This Wiki is for **technical documentation**.  
 The full projects documentation is found here: [Openki.net](http://openki.net)
 
+----
 
 ## More infos for coders
 
@@ -14,12 +15,16 @@ The full projects documentation is found here: [Openki.net](http://openki.net)
 Submissions are warmly welcome.  
 To submit a change, just fork this repo, commit your changes, and send us a pull request.
 
+----
+
 ## for Sysadmins
 
 * [[Deploying using Meteor-up|deploy_using_mup]]
 * [[Config_files]]
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating_db]]  (deployed to meteor.com)
+
+----
 
 ## for Admins
 Usefull stuff for Administrators using Openki
