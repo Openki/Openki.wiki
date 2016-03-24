@@ -8,5 +8,3 @@ For i18n we use the Pakage [meteor-messageformat](https://github.com/gadicc/mete
 - download server/mfAll.js and replace original one in your repo
 - commit it to github and pullrequest
 
-#### How to remove mf-collections in mongodb (rarly used)
-- `db.mfMeta.drop(); db.mfRevisions.drop(); db.mfStrings.drop()`
