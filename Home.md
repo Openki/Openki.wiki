@@ -1,5 +1,4 @@
-<span class="octicon octicon-book"></span>This Wiki is for **technical documentation**.  
-The full projects documentation is found here: [Openki.net](http://openki.net)
+<span class="octicon octicon-book"></span>This Wiki is for **technical documentation**. The full projects documentation is found here: [Openki.net](http://openki.net)
 
 
 ## More infos for coders
@@ -11,7 +10,8 @@ The full projects documentation is found here: [Openki.net](http://openki.net)
 * more [[Usefull stuff]] - working with meteor/openki
 * [[Future]] - thoughts about further development (the abstract layer)
 
-Submissions are warmly welcome. To submit a change, just fork this repo, commit your changes, and send us a pull request.
+Submissions are warmly welcome.  
+To submit a change, just fork this repo, commit your changes, and send us a pull request.
 
 ## for Sysadmins
 
