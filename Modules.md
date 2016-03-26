@@ -22,3 +22,6 @@ Can be done by everyone without logging-in. One can answer a comment. One can no
 
 ### GeoIp
 Region is selected by origin of IP
+
+### File-Upload
+files are stored in a mongo-collection (cfs:gridfs)
