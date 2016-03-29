@@ -25,3 +25,6 @@ Region is selected by origin of IP
 
 ### File-Upload
 files are stored in a mongo-collection (cfs:gridfs)
+
+### Updates
+checks in db if applied allready. if not collections get updated.
