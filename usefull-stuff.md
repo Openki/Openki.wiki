@@ -2,7 +2,7 @@
 
 - reset db: `$ meteor reset && meteor --settings settings.dev.json`
 - you might use some mongo-db-UI. We use [robomongo](https://robomongo.org/) regularly.
-- Ctrl-Shift-M shows the Minimongo of the client (if packageXY present)
+- Ctrl-M shows the Minimongo of the client (we use package [mongol](https://github.com/msavin/Mongol))
 
 ##### Mongo-shell
 `meteor mongo`  
