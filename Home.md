@@ -4,7 +4,7 @@ The full projects documentation is found here: [Openki.net](http://openki.net)
 ----
 
 ## Infos for coders
-
+* [[Dev Setup]]
 * [[Data model]]
 * [[General manual testing infos|General testing infos]]
 * [[Naming and Syntax Convention]]
