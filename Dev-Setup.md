@@ -1,6 +1,7 @@
-You need the [Meteor](https://meteor.com) development environment to run Openki. Follow [the instructions](https://www.meteor.com/install) to install it.
+You need the [Meteor](https://meteor.com) development environment to run Openki.  
+To install it, simply see our [readme](https://github.com/schuel/hmmm#installation-linux-osx-and-windows) (or follow [these instructions](https://www.meteor.com/install).
 
-The openki repo lives in https://github.com/schuel/hmmm, get it setup:
+The Openki repo lives in https://github.com/schuel/hmmm, get it setup:
 
 ```
 git clone https://github.com/schuel/hmmm.git
@@ -9,4 +10,4 @@ bin/install-hooks                            # this adds a few git hooks which a
 meteor --settings settings.dev.json          # this starts meteor on the default port 3000
 ```
 
-Try connecting to http://localhost:3000
+Browse to http://localhost:3000
