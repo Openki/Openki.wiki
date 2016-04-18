@@ -1,3 +1,5 @@
+make sure you did run the script `bin/install-hooks` so the version is shown on the deployed page
+
 deploy using [Mup](https://github.com/arunoda/meteor-up)
 
 ### Setup and initialize
