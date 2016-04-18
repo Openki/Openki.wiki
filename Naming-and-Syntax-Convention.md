@@ -6,7 +6,7 @@ Type 			|Format					|Example1		|Example2
 **Handlebars.Helpers**	|camelCase
 **Messageformat-keys** 	|context.nearerCtxt.shortenedText	|profile.group.draftError |course.event.edit.dateStart
 **CSS-Class**		|hyphens				|event-detail-descr	|kiosk-events-ongoing
-**CSS-Class for event-handlers**|hyphen in front and camelCase	|class="button-delete -deleteComment"		|
+**CSS-Class for event-handlers**|"js-" in front and hyphens	|class="button-delete js-delete-comment"		|
 
 - Indent using tabs.
 - use American English for variable naming and UI-text.
