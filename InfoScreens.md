@@ -1,6 +1,9 @@
 
 The infoscreen-mode is showing ongoing and upcoming Events. We use it on touch-screens at the entrances of buildings.
 
+![infoscreen](https://cloud.githubusercontent.com/assets/4281072/13411836/bc83f118-df3f-11e5-90da-e8a8f59c10ec.JPG)
+
+
 #### Styles
 * Kiosk  `.../kiosk/events/`
 * Timetable  `.../kiosk/timetable/`
