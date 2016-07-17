@@ -39,5 +39,5 @@ There are several full-screen-views for a variety of usecases
 * [[Translations]]  (i18n)
 
 
-##### Security
+## Security
 * [[security]]
