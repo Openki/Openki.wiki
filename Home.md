@@ -12,7 +12,7 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 * more [[Usefull stuff]] - working with meteor/openki
 * [[Future]] - thoughts about further development (the abstract layer)
 
-Submissions are warmly welcome.  
+[[Submissions]] are warmly welcome.  
 To submit a change, just fork this repo, commit your changes, and send us a pull request.
 
 ----
