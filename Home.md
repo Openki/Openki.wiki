@@ -7,6 +7,7 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 * [[Dev Setup]]
 * [[Data model]]
 * [[General manual testing infos|General testing infos]]
+* [[Automated Tests|testing]]
 * [[Naming and Syntax Convention]]
 * [[Modules]] - explained (Intro,Translations,Editor,Comments..)
 * more [[Usefull stuff]] - working with meteor/openki
