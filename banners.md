@@ -1,19 +1,39 @@
-#### Styles:
-- Upcomming events `.../frame/events`
-- Calendar `.../frame/calendar`
+### general filters and options
+- you can filter by location, room and groups and set the language
+   `http://localhost:3000/frame/events/?group=l1i83h&location=249znl1`
+`lg=zh_TW` `group=fooId` `location=barId` `region=Bern` 
+- Language-default is set by browser.
 
+# Schedule
 
 #### Options, Filters
-- you can filter by location, room and groups:
+- timeinterval: `openki.net/frame/schedule/?interval=120`  preset: `60`
+- separators: `openki.net/frame/schedule/?sep=8,1230,14,1715`  preset: `none`
+- startday: `openki.net/frame/schedule/?start=2038-02-3`  preset: first day of current week (depending on locale)
 
-   `http://localhost:3000/frame/events/?group=l1i83h&location=249znl1`
+#### embed code-example:
+```
+<!DOCTYPE html>
+<html>
+<body>
+    <iframe src="https://openki.net/frame/schedule/?start=2016-05-09" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Schedule">
+        <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="openki.net/frame/schedule/?start=2016-05-09">Stundenplan</a></p>
+</iframe>
+</body>
+</html>
+```
 
-- you can additionally set number of results and a language:
+# upcomming Events
 
-   `.../frame/events/?count=3&lg=zh_TW`
+![iframe_bfa_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436149/b78c86ba-3d9b-11e6-8721-141a3ab52e4f.png)
 
-  - default is 5 (loading double events and showing half of them)
-  - Language default is set by browser.
+`.../frame/events`
+
+## Options, Filters
+- you can additionally set number of results
+
+   `openki.net/frame/events/?count=3`   default is 5 (loading double events and showing half of them)
+
 
 #### embed code-example:
 ```
@@ -27,19 +47,14 @@
 </html>
 ```
 
-```
-<!DOCTYPE html>
-<html>
-<body>
-    <iframe src="https://openki.net/frame/schedule/?start=2016-05-09" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Schedule">
-        <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="openki.net/frame/schedule/?start=2016-05-09">Stundenplan</a></p>
-</iframe>
-</body>
-</html>
-```
-#### Examples
+# Calendar view:
+
+`openki.net/frame/calendar`
 
 
-![iframe_bfa_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436149/b78c86ba-3d9b-11e6-8721-141a3ab52e4f.png)
+
+# other Examples
+
+
 
 ![bildungsnetz_iframe_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436150/b923993c-3d9b-11e6-885b-3a93762d2376.png)
