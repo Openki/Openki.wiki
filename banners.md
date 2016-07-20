@@ -25,8 +25,6 @@
 
 # upcomming Events
 
-![iframe_bfa_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436149/b78c86ba-3d9b-11e6-8721-141a3ab52e4f.png)
-
 `.../frame/events`
 
 #### Options, Filters
@@ -46,6 +44,9 @@
 </body>
 </html>
 ```
+example:
+![iframe_bfa_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436149/b78c86ba-3d9b-11e6-8721-141a3ab52e4f.png)
+
 
 # Calendar view:
 
