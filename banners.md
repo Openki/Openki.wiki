@@ -26,6 +26,17 @@
 </body>
 </html>
 ```
+
+```
+<!DOCTYPE html>
+<html>
+<body>
+    <iframe src="https://openki.net/frame/schedule/?start=2016-05-09" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Schedule">
+        <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="openki.net/frame/schedule/?start=2016-05-09">Stundenplan</a></p>
+</iframe>
+</body>
+</html>
+```
 #### Examples
 
 
