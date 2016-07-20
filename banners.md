@@ -29,7 +29,7 @@
 
 `.../frame/events`
 
-## Options, Filters
+#### Options, Filters
 - you can additionally set number of results
 
    `openki.net/frame/events/?count=3`   default is 5 (loading double events and showing half of them)
