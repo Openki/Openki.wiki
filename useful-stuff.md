@@ -35,3 +35,25 @@ index c79b1fc..413e29d 100644
      if (arguments.length > 1)
        throw new Error("Can't call non-function: " + value);
 ```
+
+## Use a local copy of a package in dev
+
+Sometimes you want to tinker with a meteor package. Clone the package to a separate folder:
+
+```
+git clone https://github.com/gadicc/meteor-messageformat.git ~/src/meteor-messageformat
+```
+
+then symlink the desired packages from the `packages` dir:
+
+```
+ln -s ~/src/meteor-messageformat/packages/ui ~/src/hmmm/packages/msgfmt:ui
+```
+If you want to return to the stock version of the package, just remove the link again:
+
+```
+rm ~/src/hmmm/packages/msgfmt:ui
+```
+
+
+
