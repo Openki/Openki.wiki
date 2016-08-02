@@ -10,7 +10,7 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 * [[Automated Tests|testing]]
 * [[Naming and Syntax Convention]]
 * [[Modules]] - explained (Intro,Translations,Editor,Comments..)
-* more [[Usefull stuff]] - working with meteor/openki
+* more [[Useful stuff]] - working with meteor/openki
 * [[Future]] - thoughts about further development (the abstract layer)
 
 [[Submissions]] are warmly welcome.  
