@@ -1,6 +1,6 @@
 make sure you did run the script `bin/install-hooks` so the version is shown on the deployed page
 
-deploy using [Mup](https://github.com/arunoda/meteor-up)
+deploy using [Mup](https://github.com/arunoda/meteor-up) then using [MupX](https://github.com/arunoda/meteor-up/tree/mupx) now using a rewrite of it: [Typeloy](https://github.com/c9s/typeloy)
 
 ### Setup and initialize
 * `npm install -g mup`
