@@ -40,7 +40,7 @@ There are several full-screen-views for a variety of usecases
 * [[Translations]]  (i18n)
 
 ##### Links
-* [[Links]] Filter regions groups and stuff
+* [[Links]]: Filter `regions` `groups` and stuff
 
 ## Security
 * [[security]]
