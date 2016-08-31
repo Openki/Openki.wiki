@@ -1,4 +1,4 @@
-Examples:
+Here we go with some examples:
 
 #### group
 `https://openki.net/group/90aa41f3`   shows the start-page of group ASZ
