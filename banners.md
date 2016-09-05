@@ -46,6 +46,23 @@ example:
 `openki.net/frame/calendar`
 
 
+# list view for courses:
+
+`openki.net/frame/list` shows all courses seperated in courses witch upcoming events and courses without upcoming events.
+
+#### Options, Filters
+Chose your group by it's ID for example like this: `.../frame/list/?lg=de&group=4fb013ed`
+
+
+#### embed code-example:
+
+```
+<iframe src="https://openki.net/frame/list/?lg=de" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kursliste">
+        <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/frame/list">Kursliste</a></p>
+</iframe>
+```
+
+![capture d ecran 2016-09-06 a 00 36 20](https://cloud.githubusercontent.com/assets/4143984/18257962/e4f7d9ee-73cc-11e6-9550-b60fa4a453ee.png)
 
 # other Examples
 
