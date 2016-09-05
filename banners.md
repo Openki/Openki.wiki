@@ -5,9 +5,10 @@
 - Language-default is set by browser.
 
 # Schedule
+Weekly timetable view
 
 #### Options, Filters
-- timeinterval: `openki.net/frame/schedule/?interval=120`  preset: `60`
+- time-interval: `openki.net/frame/schedule/?interval=120`  preset: `60`
 - separators: `openki.net/frame/schedule/?sep=8,1230,14,1715`  preset: `none`
 - startday: `openki.net/frame/schedule/?start=2038-02-3`  preset: first day of current week (depending on locale)
 
