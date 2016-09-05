@@ -43,12 +43,21 @@ example:
 
 # Calendar view:
 
+show what's going on during the week
+
 `openki.net/frame/calendar`
 
+#### embed code-example:
+
+```
+<iframe src="https://openki.net/frame/calendar/?lg=de" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kalender">
+        <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/frame/calendar">Kalender</a></p>
+</iframe>
+```
 
 # list view for courses:
 
-`openki.net/frame/list` shows all courses seperated in courses witch upcoming events and courses without upcoming events.
+`openki.net/frame/list` shows all courses seperated in courses with upcoming events and courses without upcoming events.
 
 #### Options, Filters
 Chose your group by it's ID for example like this: `.../frame/list/?lg=de&group=4fb013ed`
