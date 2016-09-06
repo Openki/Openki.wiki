@@ -43,7 +43,7 @@ example:
 
 # Calendar view:
 
-show what's going on during the week
+show the events like in the events view, sorted by weekdays
 
 `openki.net/frame/calendar`
 
