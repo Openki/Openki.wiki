@@ -20,6 +20,7 @@ and timetables mostly for conferences and congresses
 - `kiosk/events/?group=foo_id`  ex: http://localhost:3000/kiosk/events/?group=90aa41f3
   - the group logo and Name is shown instead of "Openki"
 - `kiosk/events/?lg=el`  select langage
+- `kiosk/timetable?start=2016/05/13` add start and end date
 (see [[Links]] for mor options)
 
 ## Examples 
