@@ -4,14 +4,16 @@ Here we go with some examples:
 `https://openki.net/group/90aa41f3`   shows the start-page of group ASZ
 `https://openki.net/calendar?group=90aa41f3`
 
-#### location
-only for events:
-`https://openki.net/calendar?location=249znl1`
+#### venues
+the location where events take place is called venue: 
+`https://openki.net/calendar?venue=249znl1`  (only for events)
 
 #### region
-you cann allways pass a region:
+you can allways pass a region:
 `https://openki.net/?region=Bern`
-`https://openki.net/?region=9JyFCoKWkxnf8LWPh`  (zurich) when Region has a Umlaut or whitespace in its name you can use the id instead
+`https://openki.net/?region=J6GDhEEvdmdSMzPPF` when Region has a Umlaut or whitespace in its name you can use the id instead: `J6GDhEEvdmdSMzPPF`: Zürich, `eK4J208d720baaLHSzHj0`: Θεσσαλονίκη, `wj39hF2fen4fJ20822aa`: Αθήνα, `Xj3EfKDQ4S1nzFo9`: Arc Jurassien
+
+
 
 #### lang
 you can always pass the language `?lg=zh_TW`
