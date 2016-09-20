@@ -5,9 +5,9 @@ Type 			|Format					|Example1		|Example2
 **Functions and methods**|camelCase 				|toggleChecked		|hasRoleUser
 **Handlebars.Helpers**	|camelCase
 **Messageformat-keys** 	|context.nearerCtxt.shortenedText	|profile.group.draftError |course.event.edit.dateStart
-**CSS-Class**		|hyphens				|event-detail-descr	|kiosk-events-ongoing
-**CSS-Class for event-handlers**|"js-" in front and hyphens	|class="button-delete js-delete-comment"		|
-
+**HTML Class**		|hyphens				|event-detail-descr	|kiosk-events-ongoing
+**HTML Class for event-handlers**|"js-" in front and hyphens	|class="button-delete js-delete-comment"		|
+**HTML ID**             |camelCase                              |eventTitle    
 - Indent using tabs.
 - use American English for variable naming and UI-text.
 - Use feature-branches: develop new features in dedicated branches.
