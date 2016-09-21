@@ -21,6 +21,7 @@ To submit a change, just fork this repo, commit your changes, and send us a pull
 
 ## for Sysadmins
 
+* [[Setup]]
 * [[Deploying using Meteor-up|deploy_using_mup]]
 * [[Config_files]]
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
