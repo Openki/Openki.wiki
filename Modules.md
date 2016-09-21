@@ -22,8 +22,7 @@ Can be done by everyone without logging-in. One can answer a comment. One can no
 
 ### GeoIp
 Region is selected by origin of IP.  
-We use the [ServiceLocale:GeoIP](https://github.com/ServiceLocale/GeoIP)-package
-which is a wrapper for geolite (It uses [node-geoip](https://github.com/bluesmoon/node-geoip))
+We use geolite npm-package ([node-geoip](https://github.com/bluesmoon/node-geoip))
 
 ### File-Upload
 files are stored in a mongo-collection (cfs:gridfs)
