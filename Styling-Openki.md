@@ -1,3 +1,8 @@
+####Technology used
+* [Sass](http://sass-lang.com/) as our stylesheet language
+  * We use the Scss-syntax and not the indented one because of [a bug](https://github.com/englue/meteor-bootstrap3-sass/issues/31)
+* [Bootstrap](https://getbootstrap.com/) as our framework. See this page's [section on bootstrap](#bootstrap)
+
 ####Styling Openki with GitHub
 * For issues concerning the style use the label [`Style`](https://github.com/Openki/Openki/labels/Style)
 * ...and [`Mobile`](https://github.com/Openki/Openki/labels/Mobile) for the ones that specifically concern mobile devices
