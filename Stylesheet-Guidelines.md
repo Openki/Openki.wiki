@@ -41,44 +41,30 @@ Nest `pseudo-classes`, `appended classes`, `pseudo-elements` and `@media stateme
 .armillaria {
     //...
 
-    &:hover {
-        //...
-    }
+    &:hover { }
 
-    &.solidipes {
-        //...
-    }
+    &.solidipes { }
 
-    &::after {
-        //...
-    }
+    &::after { }
 
-    @media (min-width: 768px) {
-        //...
-    }
+    @media (min-width: 768px) { }
 }
 
-.armillaria > .cap {
-    //...
-}
+.armillaria > .cap { }
 
 .armillaria > .stipe {
     //...
 
-    &:active {
-        //...
-    }
+    &:active { }
 }
 
-.armillaria > .spore::before {
-    //...
-}
+.armillaria > .spore::before { }
 ```
 ####Order
 We try to keep the following order:
 
-1. Mixins
-2. Extends
+1. Extends
+2. Mixins
 3. Properties (in alphabetical order, except for cases where it's not possible -> _documentation needed_)
 4. Pseudo-Classes
 5. Appended Classes
@@ -92,21 +78,13 @@ We try to keep the following order:
     //...
     z-index: 999;
     
-    &:first-child {
-        //...
-    }
+    &:first-child { }
 
-    &.physalacriaceae {
-        //...
-    }
+    &.physalacriaceae { }
 
-    &::after {
-        //...
-    }
+    &::after { }
 
-    @media (max-width: 1920px) {
-        //...
-    }
+    @media (max-width: 1920px) { }
 }
 ```
 
