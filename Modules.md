@@ -21,7 +21,8 @@ We use [medium editor](https://github.com/yabwe/medium-editor), escaped html
 Can be done by everyone without logging-in. One can answer a comment. One can not Reply an Answer
 
 ### GeoIp
-Region is selected by origin of IP
+Region is selected by origin of IP. We use the [ServiceLocale:GeoIP](https://github.com/ServiceLocale/GeoIP)-package
+which is a wrapper for geolite (It uses [node-geoip](https://github.com/bluesmoon/node-geoip))
 
 ### File-Upload
 files are stored in a mongo-collection (cfs:gridfs)
