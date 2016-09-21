@@ -1,9 +1,9 @@
-###Stylesheet location
+##Stylesheet location
 * Stylesheets containing styles _used across multiple views_ go to [`client/styles`](https://github.com/Openki/Openki/tree/master/client/styles)
 * _Widget_ styles are stored under [`client/widgets`](https://github.com/Openki/Openki/tree/master/client/widgets)
 * Styles _specifically for views_ get stored under [`client/views`](https://github.com/Openki/Openki/tree/master/client/views)
 
-###Variables
+##Variables
 ####Location
 Variables get stored the nearest possible to where they are used. Meaning:
 * Variables used only in the same scss block get defined locally:
@@ -34,7 +34,7 @@ $fungus-stress: 0;
 * Local variables are named after the property they define _e.g._ ```$border-color```
 * Global variables are named in a way they contain information about their use and the property they define _e.g._ ```$course-border```
 
-###Code Style
+##Code Style
 ####Nesting
 Nest `pseudo-classes`, `appended classes`, `pseudo-elements` and `@media statements` if more than one. Everything else get's its own rule.
 ```scss
