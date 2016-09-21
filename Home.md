@@ -11,6 +11,7 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 * [[Naming and Syntax Convention]]
 * [[Modules]] - explained (Intro,Translations,Editor,Comments..)
 * more [[Useful stuff]] - working with meteor/openki
+* [[Styling Openki]] - all about working on the style
 * [[Future]] - thoughts about further development (the abstract layer)
 
 [[Submissions]] are warmly welcome.  
