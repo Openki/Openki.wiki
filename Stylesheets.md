@@ -1,8 +1,26 @@
-##Stylesheet location
+####Styling Openki with GitHub
+* For issues concerning the style use the label [`Style`](https://github.com/Openki/Openki/labels/Style)
+* ...and [`Mobile`](https://github.com/Openki/Openki/labels/Mobile) for the ones that specifically concern mobile devices
+* Changes to the style get done on seperate branches, all starting with `styles/`:
+  * [`styles/general`](https://github.com/Openki/Openki/tree/styles/general) for general styling
+  * [`styles/variables`](https://github.com/Openki/Openki/tree/styles/variables) for changes regarding the variables
+  * if styling something new, create a branch at `styles/new`
+
+##Stylesheets
+####Location
 * Stylesheets containing styles _used across multiple views_ go to [`client/styles`](https://github.com/Openki/Openki/tree/master/client/styles)
 * _Widget_ styles are stored under [`client/widgets`](https://github.com/Openki/Openki/tree/master/client/widgets)
 * Styles _specifically for views_ get stored under [`client/views`](https://github.com/Openki/Openki/tree/master/client/views)
 
+####Naming
+Stylesheets in [`client/widgets`](https://github.com/Openki/Openki/tree/master/client/widgets) and [`client/views`](https://github.com/Openki/Openki/tree/master/client/views) get named according to their html/javascript counterpart(s).
+
+For stylesheets in [`client/styles`](https://github.com/Openki/Openki/tree/master/client/styles) choose a short name to describe what it contains.
+
+##Bootstrap
+We use the [`reywood:bootstrap3-sass` package](https://atmospherejs.com/reywood/bootstrap3-sass) ([GitHub Repository](https://github.com/englue/meteor-bootstrap3-sass)).
+
+[`_bootstrap-variables.scss`](https://github.com/Openki/Openki/tree/master/client/styles/_bootstrap-variables.scss) contains the customizable bootstrap variables and get's imported in [`_bootstrap.scss`](https://github.com/Openki/Openki/tree/master/client/styles/_bootstrap.scss). We use our own [`_bootstrap.scss`](https://github.com/Openki/Openki/tree/master/client/styles/_bootstrap.scss) in order to be able to only load the bootstrap components we need.
 ##Variables
 ####Location
 Variables get stored the nearest possible to where they are used. Meaning:
@@ -28,7 +46,7 @@ $fungus-stress: 0;
     stress: $fungus-stress;
 }
 ```
-* Variables used across stylesheets get defined in `_variables.scss`
+* Variables used across stylesheets get defined in [`_variables.scss`](https://github.com/Openki/Openki/tree/master/client/styles/_variables.scss)
 
 ####Naming
 * Local variables are named after the property they define _e.g._ ```$border-color```
@@ -87,5 +105,4 @@ We try to keep the following order:
     @media (max-width: 1920px) { }
 }
 ```
-
 
