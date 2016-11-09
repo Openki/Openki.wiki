@@ -35,8 +35,8 @@ Usefull stuff for Administrators using Openki
 There are several full-screen-views for a variety of usecases   
 * [[InfoScreens]] (kiosk-views)
 * [[RoomScreens]]  (Tablets beside Doors)
-* [[banners]]  (embeding,iframe...)
-* [[calendar-export]] iCal (for any other webpage or calendar-application)
+* [[Frames]]  (embeding,iframe...)
+* [[Calendar-export]] iCal (for any other webpage or calendar-application)
 
 ##### Translation
 * [[Translations]]  (i18n)
