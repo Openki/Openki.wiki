@@ -18,6 +18,20 @@ Weekly timetable view
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="openki.net/frame/schedule/?start=2016-05-09">Stundenplan</a></p>
 </iframe>
 ```
+```
+<iframe 
+    name="Openki-Schedule" 
+    scrolling="yes" 
+    seamless="" 
+    src="https://openki.net/frame/schedule/?sep=1030,14,17,18,19&amp;group=90aa41f3&amp;lg=de" 
+    width="1000" 
+    height="860" 
+    frameborder="0">
+  <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: 
+    <a href="https://openki.net/frame/schedule/?sep=1030,14,17,18,19&amp;group=90aa41f3&amp;lg=de">Stundenplan</a>
+  </p>
+</iframe>
+```
 
 ![schedule2016-09-05](https://cloud.githubusercontent.com/assets/4281072/18257467/33e7fb28-73c4-11e6-8e45-c87c9f593964.png)
 
