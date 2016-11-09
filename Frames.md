@@ -1,7 +1,7 @@
 ### general filters and options
 - you can filter by location, room and groups and set the language
    `http://localhost:3000/frame/events/?group=l1i83h&location=249znl1`
-`lg=zh_TW` `group=fooId` `location=barId` `region=Bern` (for more details see [[Links]])
+`lg=zh_TW` `group=fooId` `location=barId` `region=Bern` (for more details see [[Page explaining links|Links]])
 - Language-default is set by browser.
 
 # Schedule
