@@ -3,7 +3,7 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 
 ----
 
-## Infos for coders
+# Infos for coders
 * [[Dev Setup]]
 * [[Data model]]
 * [[General manual testing infos|General testing infos]]
@@ -19,7 +19,7 @@ To submit a change, just fork this repo, commit your changes, and send us a pull
 
 ----
 
-## for Sysadmins
+# for Sysadmins
 
 * [[Setup]]
 * [[Deploying using Meteor-up|deploy_using_mup]]
@@ -29,7 +29,7 @@ To submit a change, just fork this repo, commit your changes, and send us a pull
 
 ----
 
-## for Admins
+# for Admins
 Usefull stuff for Administrators using Openki
 ##### Views
 There are several full-screen-views for a variety of usecases   
