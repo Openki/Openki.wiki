@@ -11,6 +11,7 @@ We use Kiosk-events on touch-screens at the entrances of buildings.
 `openki.net/kiosk/timetable/`
 
 and timetables mostly for conferences and congresses
+![bildschirmfoto vom 2016-11-17 01 15 12](https://cloud.githubusercontent.com/assets/4281072/20371244/a80b5be4-ac63-11e6-8790-1d24c04ecbc8.png)
 ![tdl-screen](https://cloud.githubusercontent.com/assets/4281072/16436009/acaf913e-3d9a-11e6-83f4-8ca052651371.png)
 
 ## Options 
