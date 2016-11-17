@@ -5,14 +5,18 @@ The infoscreen-mode is showing ongoing and upcoming Events.
 `openki.net/kiosk/events/`
 
 We use Kiosk-events on touch-screens at the entrances of buildings.
+
 ![infoscreen](https://cloud.githubusercontent.com/assets/4281072/13411836/bc83f118-df3f-11e5-90da-e8a8f59c10ec.JPG)
+![kiosk_bildsch](https://cloud.githubusercontent.com/assets/4281072/20371318/326f1dc0-ac64-11e6-8c0d-bfa6e569874f.png)
+
 
 # Timetable-view
 `openki.net/kiosk/timetable/`
 
 and timetables mostly for conferences and congresses
-![bildschirmfoto vom 2016-11-17 01 15 12](https://cloud.githubusercontent.com/assets/4281072/20371244/a80b5be4-ac63-11e6-8790-1d24c04ecbc8.png)
 ![tdl-screen](https://cloud.githubusercontent.com/assets/4281072/16436009/acaf913e-3d9a-11e6-83f4-8ca052651371.png)
+or:
+![timetable](https://cloud.githubusercontent.com/assets/4281072/20371278/dd020118-ac63-11e6-8d22-a8fda9746739.png)
 
 ## Options 
 - `kiosk/events/?location=bar_id&room=hall`
