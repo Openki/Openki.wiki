@@ -18,13 +18,12 @@ We use Kiosk-events on touch-screens at the entrances of buildings.
 # Timetable-view
 `.../kiosk/timetable/`
 
-This view is mostly used for conferences and congresses
+This view is mostly used for conferences and congresses. Two examples:
 <table><tr><th> 
     <img width="300" src="https://cloud.githubusercontent.com/assets/4281072/16436009/acaf913e-3d9a-11e6-83f4-8ca052651371.png" width="590" alt="">
-</th>
-
-<th> <img width="300" src="https://cloud.githubusercontent.com/assets/4281072/20371278/dd020118-ac63-11e6-8d22-a8fda9746739.png" width="590" alt="">
- </th></tr> <table>
+</th><th> 
+    <img width="300" src="https://cloud.githubusercontent.com/assets/4281072/20371278/dd020118-ac63-11e6-8d22-a8fda9746739.png" width="590" alt="">
+</th></tr> <table>
 
 
 ## Options 
@@ -37,5 +36,5 @@ This view is mostly used for conferences and congresses
 (see [[Links]] for more options)
 
 ## Examples 
-The two views combined on a laptop with external schreen @Tdl'16
+The two views combined on a laptop with external screen @Tdl'16
 ![tdl_infoscreens_4375](https://cloud.githubusercontent.com/assets/4281072/18267936/ce8e078c-7421-11e6-8330-895efc4b7d3a.JPG)
