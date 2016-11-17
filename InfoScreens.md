@@ -1,7 +1,7 @@
 The infoscreen-mode is showing ongoing and upcoming Events.
 
 
-
+----
 # Events-view
 
 url: `.../kiosk/events/`
@@ -15,6 +15,7 @@ We use Kiosk-events on touch-screens at the entrances of buildings.
     <img width="300" src="https://cloud.githubusercontent.com/assets/4281072/20371318/326f1dc0-ac64-11e6-8c0d-bfa6e569874f.png" width="590" alt="Printscreen of A.S.Z.">
 </th></tr></table>
 
+----
 # Timetable-view
 `.../kiosk/timetable/`
 
