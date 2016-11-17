@@ -5,8 +5,14 @@ The infoscreen-mode is showing ongoing and upcoming Events.
 `openki.net/kiosk/events/`
 
 We use Kiosk-events on touch-screens at the entrances of buildings.
+<div style="border:1px solid black;"><img src="https://cloud.githubusercontent.com/assets/4281072/13411836/bc83f118-df3f-11e5-90da-e8a8f59c10ec.JPG" width="590" alt=""></div>
+<br>
+
+<img style="border:1px solid black;" src="http://www.html.am/images/image-codes/milford_sound_t.jpg" width="225" height="151" alt="Photo of Milford Sound in New Zealand" />
+
 
 ![infoscreen](https://cloud.githubusercontent.com/assets/4281072/13411836/bc83f118-df3f-11e5-90da-e8a8f59c10ec.JPG)
+
 ![kiosk_bildsch](https://cloud.githubusercontent.com/assets/4281072/20371318/326f1dc0-ac64-11e6-8c0d-bfa6e569874f.png)
 
 
