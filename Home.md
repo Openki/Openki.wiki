@@ -3,7 +3,7 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 
 ----
 
-# For coders:
+# For Developers:
 * [[Dev Setup]]
 * [[Data model]]
 * [[General manual testing infos|General testing infos]]
