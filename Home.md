@@ -32,12 +32,16 @@ To submit a change, just fork this repo, commit your changes, and send us a pull
 
 # For Admins:
 Usefull stuff for Administrators using Openki
+
 ##### Views
 There are several full-screen-views for a variety of usecases   
 * [[InfoScreens]] (kiosk-views)
 * [[RoomScreens]]  (Tablets beside Doors)
 * [[Frames]]  (embeding,iframe...)
+
+##### APIs
 * [[Calendar-export]] iCal (for any other webpage or calendar-application)
+* [[JSON-export]]
 
 ##### Translation
 * [[Translations]]  (i18n)
