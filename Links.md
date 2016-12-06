@@ -1,8 +1,9 @@
 Here we go with some examples:
 
 #### group
-`https://openki.net/group/90aa41f3`   shows the start-page of group ASZ  
-`https://openki.net/calendar?group=90aa41f3`  
+- `https://openki.net/group/90aa41f3`   shows the start-page of group ASZ  
+- `https://openki.net/calendar?group=90aa41f3` 
+- `https://openki.net/calendar?groups=90aa41f3,07d1fd05` combine events of two groups in one calendar
 when group filter is active the selected region is ignored
 
 #### venues
