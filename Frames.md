@@ -59,6 +59,7 @@ Weekly timetable view
 </iframe>
 ```
 </p>
+
 example:
 ![iframe_bfa_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436149/b78c86ba-3d9b-11e6-8721-141a3ab52e4f.png)
 
@@ -79,6 +80,7 @@ show the events like in the events view, sorted by weekdays
 </iframe>
 ```
 </p>
+
 # list view for courses:
 
 `openki.net/frame/list` shows all courses seperated in courses with upcoming events and courses without upcoming events.
