@@ -53,7 +53,7 @@ Weekly timetable view
 <details>
   <summary> -> click here </summary>
   <p>
-```
+```html
 <iframe src="https://openki.net/frame/events/?lg=de&count=6" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kalender">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/calendar">Kalender</a></p>
 </iframe>
@@ -73,7 +73,7 @@ show the events like in the events view, sorted by weekdays
 <details>
   <summary> -> click here </summary>
   <p>
-```
+```html
 <iframe src="https://openki.net/frame/calendar/?lg=de" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kalender">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/frame/calendar">Kalender</a></p>
 </iframe>
@@ -91,7 +91,7 @@ Chose your group by it's ID for example like this: `.../frame/list/?lg=de&group=
 <details>
   <summary> -> click here </summary>
   <p>
-```
+```html
 <iframe src="https://openki.net/frame/list/?lg=de" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kursliste">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/frame/list">Kursliste</a></p>
 </iframe>
