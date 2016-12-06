@@ -4,6 +4,9 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 ----
 
 # For Developers:
+[[Submissions]] are warmly welcome.  
+To submit a change, just fork this repo, commit your changes, and send us a pull request.
+
 * [[Dev Setup]]
 * [[Data model]]
 * [[General manual testing infos|General testing infos]]
@@ -14,8 +17,6 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 * [[Styling Openki]] - all about working on the style
 * [[Future]] - thoughts about further development (the abstract layer)
 
-[[Submissions]] are warmly welcome.  
-To submit a change, just fork this repo, commit your changes, and send us a pull request.
 
 ----
 
