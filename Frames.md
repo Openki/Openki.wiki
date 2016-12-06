@@ -13,12 +13,15 @@ Weekly timetable view
 - startday: `openki.net/frame/schedule/?start=2038-02-3`  preset: first day of current week (depending on locale)
 
 #### Embed code-example:
-```
+<details>
+  <summary> -> click here </summary>
+  <p>
+```html
 <iframe src="https://openki.net/frame/schedule/?start=2016-05-09" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Schedule">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="openki.net/frame/schedule/?start=2016-05-09">Stundenplan</a></p>
 </iframe>
 ```
-```
+```html
 <iframe 
     name="Openki-Schedule" 
     scrolling="yes" 
@@ -32,6 +35,7 @@ Weekly timetable view
   </p>
 </iframe>
 ```
+</p>
 
 ![schedule2016-09-05](https://cloud.githubusercontent.com/assets/4281072/18257467/33e7fb28-73c4-11e6-8e45-c87c9f593964.png)
 
@@ -46,11 +50,15 @@ Weekly timetable view
 
 
 #### embed code-example:
+<details>
+  <summary> -> click here </summary>
+  <p>
 ```
 <iframe src="https://openki.net/frame/events/?lg=de&count=6" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kalender">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/calendar">Kalender</a></p>
 </iframe>
 ```
+</p>
 example:
 ![iframe_bfa_2016-06-04](https://cloud.githubusercontent.com/assets/4281072/16436149/b78c86ba-3d9b-11e6-8721-141a3ab52e4f.png)
 
@@ -62,13 +70,15 @@ show the events like in the events view, sorted by weekdays
 `openki.net/frame/calendar`
 
 #### embed code-example:
-
+<details>
+  <summary> -> click here </summary>
+  <p>
 ```
 <iframe src="https://openki.net/frame/calendar/?lg=de" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kalender">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/frame/calendar">Kalender</a></p>
 </iframe>
 ```
-
+</p>
 # list view for courses:
 
 `openki.net/frame/list` shows all courses seperated in courses with upcoming events and courses without upcoming events.
@@ -78,12 +88,15 @@ Chose your group by it's ID for example like this: `.../frame/list/?lg=de&group=
 
 
 #### embed code-example:
-
+<details>
+  <summary> -> click here </summary>
+  <p>
 ```
 <iframe src="https://openki.net/frame/list/?lg=de" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Kursliste">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="http://openki.net/frame/list">Kursliste</a></p>
 </iframe>
 ```
+</p>
 
 ![capture d ecran 2016-09-06 a 00 36 20](https://cloud.githubusercontent.com/assets/4143984/18257962/e4f7d9ee-73cc-11e6-9550-b60fa4a453ee.png)
 
