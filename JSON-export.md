@@ -6,7 +6,7 @@ https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
 tags: `all` tags have to fit (if `any` is needed additionally : please crate an issue)
 
 <details>
-  <summary> -> click here to see data-structure</summary>
+  <summary> -> click here to see data-structure <- </summary>
 <p>
 ```javascript
 {
