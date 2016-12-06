@@ -12,7 +12,7 @@ Weekly timetable view
 - separators: `openki.net/frame/schedule/?sep=8,1230,14,1715`  preset: `none`
 - startday: `openki.net/frame/schedule/?start=2038-02-3`  preset: first day of current week (depending on locale)
 
-#### embed code-example:
+#### Embed code-example:
 ```
 <iframe src="https://openki.net/frame/schedule/?start=2016-05-09" width="1100" height="260" seamless frameborder="0" scrolling="no" name="Openki-Schedule">
         <p>Ihr Browser kann leider keine eingebetteten Frames anzeigen: Sie können die eingebettete Seite über den folgenden Link aufrufen: <a href="openki.net/frame/schedule/?start=2016-05-09">Stundenplan</a></p>
@@ -35,7 +35,7 @@ Weekly timetable view
 
 ![schedule2016-09-05](https://cloud.githubusercontent.com/assets/4281072/18257467/33e7fb28-73c4-11e6-8e45-c87c9f593964.png)
 
-# upcomming Events
+# Upcoming Events
 
 `.../frame/events`
 
