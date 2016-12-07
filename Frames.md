@@ -41,6 +41,7 @@ Events are shown without dates if they take place in start-week and in any of th
 ```
 </p>
 
+preview:
 ![schedule2016-09-05](https://cloud.githubusercontent.com/assets/4281072/18257467/33e7fb28-73c4-11e6-8e45-c87c9f593964.png)
 
 # Upcoming Events
