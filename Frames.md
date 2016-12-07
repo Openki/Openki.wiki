@@ -8,9 +8,11 @@
 Weekly timetable view
 
 #### Options, Filters
-- time-interval: `openki.net/frame/schedule/?interval=120`  preset: `60`
-- separators: `openki.net/frame/schedule/?sep=8,1230,14,1715`  preset: `none`
 - startday: `openki.net/frame/schedule/?start=2038-02-3`  preset: first day of current week (depending on locale)
+- time-interval: `openki.net/frame/schedule/?interval=120`  preset: `60`
+- separators: `openki.net/frame/schedule/?sep=8,1230,14,1715`  preset: `none`  
+events that start later than a (automatic or manual) separator are shown with `<starttime>`
+
 
 Events are shown without dates if they take place in start-week and in any of the 3 following ones. if they start in one of the next 3 weeks they are shown with `start:<date>` if they appear only once they appear with `<date>` only.
 
