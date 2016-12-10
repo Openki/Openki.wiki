@@ -1,17 +1,17 @@
-Here is the behaviour some Plugins explained. If they are 3rd party packages
+Here we explain the behaviour of some of the plugins or 3rd party packages used in Openki.
 
 ### Introduction
-"Show introduction" is shown allways until closing, which gets stored in local storage (cookie)  
+"Show introduction" is shown always until closing, which gets stored in local storage (cookie)  
 It reopens when clicking on Openki-icon
 
 ### Language selection
 The default language is selected by user-agent  
 When user is logged in, and switches language, it is stored in user-seetings.
-- then language switches automatically if user loges in
-- emails can be sent in users lang.
+- then language switches automatically if user logs in
+- emails can be sent in users' language.
 
 ### Translations
-For i18n we use the Pakage [meteor-messageformat](https://github.com/gadicc/meteor-messageformat) from Gadi Cohen.  
+For i18n we use the Package [meteor-messageformat](https://github.com/gadicc/meteor-messageformat) from Gadi Cohen.  
 Every logged-in user can contribute in any language
 
 ### Editor
