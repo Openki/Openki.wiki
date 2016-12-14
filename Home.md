@@ -5,7 +5,8 @@ The full projects documentation is found here: [about.openki.net](http://about.o
 
 # For Developers:
 [[Submissions]] are warmly welcome.  
-To submit a change, just fork this repo, commit your changes, and send us a pull request.
+
+To submit a change, fork this repo, commit your changes, and send us a pull request.
 
 * [[Dev Setup]]
 * [[Data model]]
