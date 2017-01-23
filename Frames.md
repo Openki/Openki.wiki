@@ -1,3 +1,5 @@
+With iframes you can embed Openki into your own web-page.
+
 #### general filters and options
 - you can filter by location, room and groups and set the language
    `http://localhost:3000/frame/events/?group=l1i83h&location=249znl1`
