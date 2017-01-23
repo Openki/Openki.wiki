@@ -1,4 +1,4 @@
-With iframes you can embed Openki into your own web-page.
+With iframes you can embed Openki into your own web-page. There are 4 different views at the moment: Schedule, Upcoming Events, Calendar and Course-list.
 
 #### general filters and options
 - you can filter by location, room and groups and set the language
