@@ -1,4 +1,4 @@
-##### general filters and options
+#### general filters and options
 - you can filter by location, room and groups and set the language
    `http://localhost:3000/frame/events/?group=l1i83h&location=249znl1`
 `lg=zh_TW` `group=fooId` `location=barId` `region=Bern` (for more details see [[Page explaining links|Links]])
@@ -7,7 +7,7 @@
 # Schedule
 Weekly timetable view
 
-#### Options, Filters
+##### Options, Filters
 - startday: `openki.net/frame/schedule/?start=2038-02-3`  preset: first day of current week (depending on locale)
 - default time-interval: `openki.net/frame/schedule/?interval=120`  preset: `60`
 - manual time-separators: `openki.net/frame/schedule/?sep=8,1230,14,1715`  preset: `none`  
@@ -16,7 +16,7 @@ events that start later than a (automatic or manual) separator are shown with `<
 
 Events are shown without dates if they take place in start-week and in any of the 3 following ones. if they start in one of the next 3 weeks they are shown with `start:<date>` if they appear only once they appear with `<date>` only.
 
-#### Embed code-example:
+##### Embed code-example:
 <details>
   <summary> -> click here </summary>
   <p>
