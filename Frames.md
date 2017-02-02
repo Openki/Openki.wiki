@@ -46,6 +46,38 @@ Events are shown without dates if they take place in start-week and in any of th
 #### preview:
 ![schedule2016-09-05](https://cloud.githubusercontent.com/assets/4281072/18257467/33e7fb28-73c4-11e6-8e45-c87c9f593964.png)
 
+
+
+# Calendar
+upcoming events mostly for sidebars
+
+##### Options, Filters
+not yet supported.
+
+##### Embed code-example:
+<details>
+  <summary> -> click here </summary>
+  <p>
+```html
+<iframe 
+    src="https://openki.net/frame/calendar/" 
+    width="300" 
+    height="900" 
+    seamless="" 
+    frameborder="0" 
+    scrolling="no" 
+    name="Openki-Calendar">
+</iframe>
+```
+</p>
+
+#### preview:
+![bildschirmfoto vom 2017-02-02 03 33 41](https://cloud.githubusercontent.com/assets/4281072/22535029/7e20cd1a-e8f8-11e6-964a-836ea34628e6.png)
+
+
+
+
+
 # Upcoming Events
 
 `.../frame/events`
