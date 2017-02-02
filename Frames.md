@@ -1,10 +1,10 @@
 With iframes you can embed Openki into your own web-page. There are 4 different views at the moment: Schedule, Upcoming Events, Calendar and Course-list.
 
 #### general filters and options
-- you can filter by location, room and groups and set the language
+- You can filter by location, room and groups and set the language
    `http://localhost:3000/frame/events/?group=l1i83h&location=249znl1`
 `lg=zh_TW` `group=fooId` `location=barId` `region=Bern` (for more details see [[Page explaining links|Links]])
-- most of the generated links for groups you can get by clicking on the gear-wheel top-right of an own group
+- Most of the generated links for groups you can get by clicking on the gear-wheel top-right of an own group
 - Language-default is set by browser.
 
 # Schedule
