@@ -53,7 +53,9 @@ Events are shown without dates if they take place in start-week and in any of th
 upcoming events mostly for sidebars
 
 ##### Options, Filters
-not yet supported.
+See general filters and options [above](#general-filters-and-options)
+
+**Style**: you can change th design with `bgcolor`, `color`, `eventbg`, `eventcolor`, `linkcolor`
 
 ##### Embed code-example:
 <details>
