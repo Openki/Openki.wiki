@@ -11,10 +11,43 @@ the location where events take place is called venue:
 `https://openki.net/calendar?venue=249znl1`  (only for events)
 
 #### region
-you can allways pass a region:  
+you can allways pass a region:(use regions id to be on the save side)  
 `https://openki.net/?region=Bern`  
-`https://openki.net/?region=J6GDhEEvdmdSMzPPF` when Region has a Umlaut or whitespace in its name you can use the id instead:  
-`J6GDhEEvdmdSMzPPF`: Zürich, `eK4J208d720baaLHSzHj0`: Θεσσαλονίκη, `wj39hF2fen4fJ20822aa`: Αθήνα, `Xj3EfKDQ4S1nzFo9`: Arc Jurassien
+`https://openki.net/?region=J6GDhEEvdmdSMzPPF` when Region has a Umlaut or whitespace in its name you should definitly use the id:  
+
+
+
+
+<details>
+  <summary> click here to see the IDs </summary>
+  <p>
+
+`J6GDhEEvdmdSMzPPF`: Zürich,  
+`eK4J208d720baaLHSzHj0`: Θεσσαλονίκη,  
+`wj39hF2fen4fJ20822aa`: Αθήνα,  
+`Xj3EfKDQ4S1nzFo9`: Jura (BEJUNE) [ehem. "Arc Jurassien"],  
+`Siifr2P7drkv66FNA`: Bern,  
+`doR7JQH0jDE7Uunp3`: Frauenfeld,  
+`nH6iit84MueHhnl04`: Aarhus,  
+`kEu49vBsKjei0opFs`: Berlin,  
+`4S3vnzFj3wjhgQzo9`: London,  
+`JEhc83S4SdsJE0e`: Fribourg,  
+`wvoJEz0eSerrAJ`: Winterthur  
+
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #### lang
 you can always pass the language `?lg=zh_TW`
