@@ -37,7 +37,7 @@ Usefull stuff for Administrators using Openki
 ##### Views
 There are several full-screen-views for a variety of usecases   
 * [[Infoscreens]] (kiosk-views)
-* [[RoomScreens]]  (Tablets beside Doors)
+* [[Roomscreens]]  (Tablets beside Doors)
 * [[Frames]]  (embeding,iframe...)
 
 ##### APIs
