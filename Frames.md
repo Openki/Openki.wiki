@@ -55,7 +55,7 @@ upcoming events mostly for sidebars
 ##### Options, Filters
 See general filters and options [above](#general-filters-and-options)
 
-**Style**: you can change the style with `bgcolor`, `color`, `eventbg`, `eventcolor`, `linkcolor` (color as hex-value, e.g. `color=3faefd`) and `fontsize` (with unit, e.g. `fontsize=24px`).
+**Style**: you can change the style with `bgcolor`, `color`, `eventbg`, `eventcolor`, `linkcolor` (color as hex-value, e.g. `color=3faefd`) and `fontsize` (in px, e.g. `fontsize=24`).
 
 ##### Embed code-example:
 <details>
