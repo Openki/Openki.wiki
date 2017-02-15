@@ -35,7 +35,7 @@ To submit a change, fork this repo, commit your changes, and send us a pull requ
 Usefull stuff for Administrators using Openki
 
 ##### Views
-There are several full-screen-views for a variety of usecases   
+There are several views for a variety of usecases   
 * [[Infoscreens]] (kiosk-views)
 * [[Frames]]  (embeding,iframe...)
 
