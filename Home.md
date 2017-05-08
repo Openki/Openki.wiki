@@ -28,11 +28,12 @@ To submit a change, fork this repo, commit your changes, and send us a pull requ
 * [[Config_files]]
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating_db]]  (deployed to meteor.com)
+* [[Removing obsolete translations]]
 
 ----
 
 # For Admins:
-Usefull stuff for Administrators using Openki
+Useful stuff for Administrators using Openki
 
 ##### Views
 There are several views for a variety of usecases   
