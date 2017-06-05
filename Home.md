@@ -29,6 +29,7 @@ To submit a change, fork this repo, commit your changes, and send us a pull requ
 * [[Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating_db]]  (deployed to meteor.com)
 * [[Removing obsolete translations]]
+* [[Watching Openki Log]]
 
 ----
 
