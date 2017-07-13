@@ -8,6 +8,7 @@ tags: `all` tags have to fit (if `any` is needed additionally : please crate an 
 <details>
   <summary> -> click here to see data-structure <- </summary>
   <p>
+
 ```javascript
 {
 	'_id':              'GroupName',
