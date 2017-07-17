@@ -34,18 +34,18 @@ there are more fields sent but they can still change.
 
 ## Events
 
-Query: `https://openki.net/api/0/json/events?group=group_Id?start=
+Query: `https://staging.openki.net/api/0/json/events?group=group_Id?start=
 
 <details>
   <summary> filter options: (click here)  </summary>
   <p>
 
-filters similar to frames:
-- [ ] `?group=l1i83h`     multiple groups?
-- [ ] `?start=2018-02-3`    dates starting from that day   is `now` an option?   we need time aswell I guess?
-- [ ] `?end=2018-02-10`
-- [ ] `?region=Bern`     or Id
-- [ ] `?location=barId`
+most used filters are ex:
+- `?group=l1i83h`     or groups=(comma separated list of groups where one must match)
+- `?after=2018-02-3T12:30` 
+- `?before=2018-02-10`
+- `?region=id`
+- `?venue=barId`
 
 </details>
 
