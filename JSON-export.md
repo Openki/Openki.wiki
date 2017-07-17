@@ -53,14 +53,14 @@ most used filters are ex:
   <summary> Reply (click here) </summary>
   <p>
 
-  (please note this is a first draft: if someone finds some standards let us know)
+  (please note this is a first draft: If you find some standards let us know)
 
 ```javascript
 
 {
-	'id':               'Openki_EventId',
-	'title':             'EventTitle',
-	'description':      'EventDescription',
+	'id':            'Openki_EventId',
+	'title':         'EventTitle',
+	'description':   'EventDescription',  // with html tags
 	'venue':            {
 		'name':             'VenueName'
 		'loc':              {
@@ -68,34 +68,39 @@ most used filters are ex:
 			'coordinates':      [8.55952, 47.41030]   // attention to order: long, lat
 		}
 	} 
-	course: {
-		name
-		id
-		url
+	'course': {
+		'name':
+		'id':
+		'url':
 	} 
 	'startLocal':    in local time (offset in standard included)
-	'endLocal':
-	'start':    
-	'end':
-	'duration':
-	'url':             'https://openki.net/event/id/EventName',
-	'internal'
-	'room'
+	'endLocal':	 "2017-12-07T16:00"
+	'endLocal'	 "2017-12-07T18:00"
+	'start':         "2017-12-07T15:00:00.000Z"
+	'end':           "2017-12-07T17:00:00.000Z"
+	'duration':      //in minutes
+	'url':           'https://openki.net/event/id/EventName',
+	'sourceLink':    "https://staging.openki.net/event/22EsvFeqZgoszg8Ex/arabisch"
+	'internal':      boolean
+	'room':          RoomName
 	'groups': [{
-		id
-		name
-		short
+		'id':
+		'name':
+		'short':
 	}]
 }
 ```
 
-Later maybe:
+### Later maybe:
+Add `now` as valid value to date filters.
+
+Possible further fields to export:
 ```
-	'created':        'creation date'
-	'regon':            'regionName'       //needed?
-	'timezone':
-	'language':        'en',
-	'categories':              ['TransitionZH', 'competition']
+	'created':          'creation date',
+	'regon':            'regionName',
+	'timezone':         '',
+	'language':         'en',
+	'categories':       ['Sports', 'MartialArts']
 ```
 
 </details>
