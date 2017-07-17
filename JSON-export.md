@@ -1,8 +1,7 @@
 
 ## Groups
+not life yet...
 Query: https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
-
-tags: `all` tags have to fit (if `any` is needed additionally : please crate an issue)
 
 <details>
   <summary> Data-structure of return: (click here) </summary>
@@ -26,7 +25,7 @@ tags: `all` tags have to fit (if `any` is needed additionally : please crate an 
 	'tags':              ['TransitionZH', 'food', 'rawfood']
 }
 ```
-
+filter by tags: `all` tags have to fit (if `any` is needed additionally : please crate an issue)
 there are more fields sent but they can still change.
 </p>
 
