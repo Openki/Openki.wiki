@@ -41,8 +41,8 @@ There are several views for a variety of usecases
 * [[Frames]]  (embeding,iframe...)
 
 ##### APIs
-* [[Calendar-export]] iCal (for any other webpage or calendar-application)
-* [[JSON-export]]
+* [[Calendar interface|Calendar-export]] iCal (for any other webpage or calendar-application)
+* [[JSON interface|JSON-export]]
 
 ##### Translation
 * [[Translations]]  (i18n)
