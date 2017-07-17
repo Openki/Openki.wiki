@@ -40,12 +40,33 @@ Query: `https://staging.openki.net/api/0/json/events?group=group_Id?start=
   <summary> filter options: (click here)  </summary>
   <p>
 
-most used filters are ex:
+These are the most used filters:
 - `?group=l1i83h`     or groups=(comma separated list of groups where one must match)
 - `?after=2018-02-3T12:30` 
 - `?before=2018-02-10`
 - `?region=id`
 - `?venue=barId`
+
+
+<details>
+  <summary> filter options: (click here)  </summary>
+  <p>
+
+	course: id,
+	region: id,
+	search: string,
+	categories: ids,
+	group: id,
+	groups: ids,
+	venue: string,
+	room: string,
+	start: date,
+	before: date,
+	after: date,
+	end: date,
+	internal: flag,
+
+</details>
 
 </details>
 
