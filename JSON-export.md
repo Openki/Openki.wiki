@@ -51,6 +51,7 @@ These are the most used filters:
 <details>
   <summary> all options: (click here)  </summary>
   <p>
+
 	course: id,
 	region: id,
 	search: string,
