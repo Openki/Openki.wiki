@@ -49,9 +49,8 @@ These are the most used filters:
 
 
 <details>
-  <summary> filter options: (click here)  </summary>
+  <summary> all options: (click here)  </summary>
   <p>
-
 	course: id,
 	region: id,
 	search: string,
