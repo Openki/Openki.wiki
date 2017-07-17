@@ -1,12 +1,11 @@
 
 ## Groups
-query:
-https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
+Query: https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
 
 tags: `all` tags have to fit (if `any` is needed additionally : please crate an issue)
 
 <details>
-  <summary> -> click here to see data-structure <- </summary>
+  <summary> Data-structure of return: (click here) </summary>
   <p>
 
 ```javascript
@@ -27,10 +26,76 @@ tags: `all` tags have to fit (if `any` is needed additionally : please crate an 
 	'tags':              ['TransitionZH', 'food', 'rawfood']
 }
 ```
+
 there are more fields sent but they can still change.
 </p>
+
 </details>
 
 ## Events
 
-upcomming
+Query: `https://openki.net/api/0/json/events?group=group_Id?start=
+
+<details>
+  <summary> filter options: (click here)  </summary>
+  <p>
+
+filters similar to frames:
+- [ ] `?group=l1i83h`     multiple groups?
+- [ ] `?start=2018-02-3`    dates starting from that day   is `now` an option?   we need time aswell I guess?
+- [ ] `?end=2018-02-10`
+- [ ] `?region=Bern`     or Id
+- [ ] `?location=barId`
+
+</details>
+
+<details>
+  <summary> Reply (click here) </summary>
+  <p>
+
+  (please note this is a first draft: if someone finds some standards let us know)
+
+```javascript
+
+{
+	'id':               'Openki_EventId',
+	'title':             'EventTitle',
+	'description':      'EventDescription',
+	'venue':            {
+		'name':             'VenueName'
+		'loc':              {
+			'type':'Point',
+			'coordinates':      [8.55952, 47.41030]   // attention to order: long, lat
+		}
+	} 
+	course: {
+		name
+		id
+		url
+	} 
+	'startLocal':    in local time (offset in standard included)
+	'endLocal':
+	'start':    
+	'end':
+	'duration':
+	'url':             'https://openki.net/event/id/EventName',
+	'internal'
+	'room'
+	'groups': [{
+		id
+		name
+		short
+	}]
+}
+```
+
+Later maybe:
+```
+	'created':        'creation date'
+	'regon':            'regionName'       //needed?
+	'timezone':
+	'language':        'en',
+	'categories':              ['TransitionZH', 'competition']
+```
+
+</details>
