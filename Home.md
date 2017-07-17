@@ -24,16 +24,16 @@ To submit a change, fork this repo, commit your changes, and send us a pull requ
 
 * [[Setup]]
 * [[Deploying using Meteor-up|deploy_using_mup]]
-* [[Config_files]]
-* [[Remotely_resetting_db]]   (deployed to meteor.com)
-* [[Migrating_db]]  (deployed to meteor.com)
+* [[Config Files|Config_files]]
+* [[Remotely resetting db|Remotely_resetting_db]]   (deployed to meteor.com)
+* [[Migrating db|Migrating_db]]  (deployed to meteor.com)
 * [[Removing obsolete translations]]
 * [[Watching Openki Log]]
 
 ----
 
 # For Admins:
-Useful stuff for Administrators using Openki
+Useful stuff for website-administrators using Openki
 
 ##### Views
 There are several views for a variety of usecases   
