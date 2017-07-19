@@ -42,7 +42,7 @@ There are several views for a variety of usecases
 
 ##### APIs
 * [[Calendar interface|Calendar-export]] iCal (for any other webpage or calendar-application)
-* [[JSON interface|JSON-export]]
+* [[JSON interface|JSON-API]]
 
 ##### Translation
 * [[Translations]]  (i18n)
