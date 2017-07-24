@@ -41,7 +41,7 @@ Query: `https://staging.openki.net/api/0/json/events?group=group_Id?start=
 
 These are the most used filters:
 - `?group=l1i83h`     or groups=(comma separated list of groups where one must match)
-- `?after=2018-02-3T12:30`   `?after=now`
+- `?after=2018-02-03T12:30`   `?after=now`
 - `?before=2018-02-10`
 - `?region=id`
 - `?venue=barId`
