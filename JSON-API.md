@@ -33,7 +33,7 @@ there are more fields sent but they can still change.
 
 ## Events
 
-Query: `https://staging.openki.net/api/0/json/events?group=group_Id?start=
+Query: `https://staging.openki.net/api/0/json/events?group=group_Id&start=
 
 <details>
   <summary> filter options: (click here)  </summary>
