@@ -6,7 +6,7 @@ How to Link. Here we go with some query examples:
 - `https://openki.net/calendar?groups=90aa41f3,07d1fd05` combine events of two groups in one calendar
 when group filter is active the selected region is ignored
 
-### venues
+### venue
 the location where events take place is called venue:  
 `https://openki.net/calendar?venue=249znl1`  (only for events)
 
@@ -35,8 +35,8 @@ you can allways pass a region:(use regions id to be on the save side)
 </details>
 
 
-### internal
-
+### internal-flag
+Internal courses and events (of groups / in venues) are always returned when respective group or venue filter is active. 
 
 
 ### lang
