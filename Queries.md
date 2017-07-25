@@ -1,22 +1,19 @@
-Here we go with some query examples:
+How to Link. Here we go with some query examples:
 
-#### group
+### group
 - `https://openki.net/group/90aa41f3`   shows the start-page of group ASZ  
 - `https://openki.net/calendar?group=90aa41f3` 
 - `https://openki.net/calendar?groups=90aa41f3,07d1fd05` combine events of two groups in one calendar
 when group filter is active the selected region is ignored
 
-#### venues
+### venues
 the location where events take place is called venue:  
 `https://openki.net/calendar?venue=249znl1`  (only for events)
 
-#### region
+### region
 you can allways pass a region:(use regions id to be on the save side)  
 `https://openki.net/?region=Bern`  
 `https://openki.net/?region=J6GDhEEvdmdSMzPPF` when Region has a Umlaut or whitespace in its name you should definitly use the id:  
-
-
-
 
 <details>
   <summary> click here to see the IDs </summary>
@@ -35,19 +32,12 @@ you can allways pass a region:(use regions id to be on the save side)
 `wvoJEz0eSerrAJ`: Winterthur  
 
 </p>
+</details>
+
+
+### internal
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-#### lang
-you can always pass the language `?lg=zh_TW`
+### lang
+you can always set language by passing `?lg=zh_TW`
