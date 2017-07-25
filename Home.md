@@ -48,7 +48,7 @@ There are several views for a variety of usecases
 * [[Translations]]  (i18n)
 
 ##### Links
-* [[Links]]: Filter `regions` `groups` and stuff
+* [[Queries]]: Filter `regions` `groups` and stuff in URLs / Links
 
 ## Security
 * [[security]]
