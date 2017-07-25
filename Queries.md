@@ -36,7 +36,7 @@ you can allways pass a region:(use regions id to be on the save side)
 
 
 ### internal-flag
-Internal courses and events (of groups / in venues) are always returned when respective group or venue filter is active. 
+Internal courses and events (of groups / in venues) are always returned when respective group or venue filter is active. Read more: [[internal]]
 
 
 ### lang
