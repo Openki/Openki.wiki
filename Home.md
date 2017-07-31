@@ -1,5 +1,5 @@
 <span class="octicon octicon-book"></span>This Wiki is for **technical documentation**.  
-The full projects documentation is found here: [about.openki.net](http://about.openki.net)
+The full project's documentation is found here: [about.openki.net](http://about.openki.net)
 
 ----
 
