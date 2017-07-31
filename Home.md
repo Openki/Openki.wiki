@@ -25,7 +25,6 @@ To submit a change, fork this repo, commit your changes, and send us a pull requ
 * [[Setup]]
 * [[Deploying using Meteor-up|deploy_using_mup]]
 * [[Config Files|Config_files]]
-* [[Remotely resetting db|Remotely_resetting_db]]   (deployed to meteor.com)
 * [[Migrating db|Migrating_db]]  (deployed to meteor.com)
 * [[Removing obsolete translations]]
 * [[Watching Openki Log]]
