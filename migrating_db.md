@@ -1,4 +1,8 @@
+Copy db from a deployed instance to local machine:  
+in bin/ `./dbclone sshUser@domain.example db-name`
+
 #### Dump db
+old example for sites deployed to meteor.com
 did you install mongodb-clients? if not, do so.  
 run in project-dir:
 
