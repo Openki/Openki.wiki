@@ -6,5 +6,9 @@
 
     bin/test
 
+Note that you might have to do a `meteor reset` if you've meddled with your database.
+
 ### See
 https://github.com/schuel/hmmm/issues/353
+
+    
