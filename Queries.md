@@ -1,4 +1,6 @@
-How to Link. Here we go with some query examples:
+How to Link.  
+Usable for all [[iFrames|Frames]], our [[JSON|JSON-API]]- and [[ical|calendar-export]]-API and the [[Screen-view|Infoscreens]]  
+Here we go with some query examples:
 
 ### group
 - `https://openki.net/group/90aa41f3`   shows the start-page of group ASZ  
