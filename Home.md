@@ -17,7 +17,7 @@ In the interest of having a open and welcoming environment for everyone, we agre
 * more [[Useful stuff]] - working with meteor/openki
 * [[Styling Openki]] - all about working on the style
 * [[Future]] - thoughts about further development (the abstract layer)
-
+* [[Search_engines]] 
 
 ----
 
