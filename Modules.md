@@ -25,7 +25,11 @@ Region is selected by origin of IP.
 We use geolite npm-package ([node-geoip](https://github.com/bluesmoon/node-geoip))
 
 ### File-Upload
-files are stored in a mongo-collection (cfs:gridfs)
+we removed the package
+Depricated: files are stored in a mongo-collection (cfs:gridfs)
 
 ### Updates
-checks in db if applied allready. if not collections get updated.
+checks in db if applied already. if not collections get updated.
+
+### Search-engines
+We let Search-engines find content on prerendered html pages: [[Search_engines]] 
