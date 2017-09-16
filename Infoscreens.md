@@ -11,6 +11,7 @@ We use Kiosk-events on touch-screens at the entrances of buildings.
 <br>
 
 [![infoscreen](https://cloud.githubusercontent.com/assets/4281072/13411836/bc83f118-df3f-11e5-90da-e8a8f59c10ec.JPG)](https://cloud.githubusercontent.com/assets/4281072/13411836/bc83f118-df3f-11e5-90da-e8a8f59c10ec.JPG)
+
 <table><tr><th> 
 <a href="https://cloud.githubusercontent.com/assets/4281072/20371318/326f1dc0-ac64-11e6-8c0d-bfa6e569874f.png">
 <img width="300" src="https://cloud.githubusercontent.com/assets/4281072/20371318/326f1dc0-ac64-11e6-8c0d-bfa6e569874f.png" width="590" alt="Printscreen of A.S.Z."></a>
