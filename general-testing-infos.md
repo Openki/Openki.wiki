@@ -1,6 +1,6 @@
 ## create Test-data
 
-when loading meteor with `meteor --settings settings.dev.json` the system will start to load test-data into the collection (when starting with an empty db).
+when loading meteor with `meteor npm run dev` the system will start to load test-data into the collection (when starting with an empty db).
 
 ### users
 all Users enrolled in any loaded test-data get created.
