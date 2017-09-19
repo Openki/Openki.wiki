@@ -1,6 +1,6 @@
 ## working with mongo-db
 
-- reset db: `$ meteor reset && meteor --settings settings.dev.json`
+- reset db: `$ meteor reset && meteor npm run dev`
 - you might use some mongo-db-UI. We use [robomongo](https://robomongo.org/) regularly.
 - Ctrl-M shows the Minimongo of the client (we use package [mongol](https://github.com/msavin/Mongol))
 
