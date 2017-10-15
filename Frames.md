@@ -1,12 +1,12 @@
 With our views especially made for [iframes](https://en.wikipedia.org/wiki/HTML_element#Frames) you can easily embed Openki into your own webpage.
 
 For now we have the following views:
-- [Courselist](https://github.com/Openki/Openki/wiki/Frames#Courselist) (a list of courses)
-- [Propose](https://github.com/Openki/Openki/wiki/Frames#Propose) (directly propose a course on Openki)
-- [Calendar](https://github.com/Openki/Openki/wiki/Frames#Calendar) (a list of events grouped by date)
-- [Schedule](https://github.com/Openki/Openki/wiki/Frames#Schedule) (a classic timetable-like overview of events)
-- [Events](https://github.com/Openki/Openki/wiki/Frames#Events) (event boxes)
-- [Week](https://github.com/Openki/Openki/wiki/Frames#Week) (event boxes grouped by date)
+- [Courselist](https://github.com/Openki/Openki/wiki/Frames#courselist) (a list of courses)
+- [Propose](https://github.com/Openki/Openki/wiki/Frames#propose) (directly propose a course on Openki)
+- [Calendar](https://github.com/Openki/Openki/wiki/Frames#calendar) (a list of events grouped by date)
+- [Schedule](https://github.com/Openki/Openki/wiki/Frames#schedule) (a classic timetable-like overview of events)
+- [Events](https://github.com/Openki/Openki/wiki/Frames#events) (event boxes)
+- [Week](https://github.com/Openki/Openki/wiki/Frames#week) (event boxes grouped by date)
 
 ## Filters and other options
 With every frame you can use the filters and options described [here](https://github.com/Openki/Openki/wiki/Queries) to define what exactly you want to be shown.
