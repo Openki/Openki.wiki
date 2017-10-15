@@ -19,7 +19,7 @@ Additionally there's special options for some of the frame views which you can f
 A simple list of courses, useful for sidebars etc. Clicking on a course shows the course description and a link to the course details page on openki.net
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [[here|Queries]](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]].
 
 ### Style
 In order to make the embedded course list blend in nicely with your webpage you can choose a custom set of colors and set the font size. As for the colors there are general and more specific color rules which can be set overwriting the others, so you can extensively customize the look of your list.
