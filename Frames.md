@@ -9,7 +9,7 @@ For now we have the following views:
 - [Week](https://github.com/Openki/Openki/wiki/Frames#week) (event boxes grouped by date)
 
 ## Filters and other options
-With every frame you can use the filters and options described [here](https://github.com/Openki/Openki/wiki/Queries) to define what exactly you want to be shown.
+With every frame you can use the filters and options described [[here|Queries]] to define what exactly you want to be shown.
 
 Additionally there's special options for some of the frame views which you can find below in the respective section.
 
@@ -19,7 +19,7 @@ Additionally there's special options for some of the frame views which you can f
 A simple list of courses, useful for sidebars etc. Clicking on a course shows the course description and a link to the course details page on openki.net
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [here](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]](https://github.com/Openki/Openki/wiki/Queries).
 
 ### Style
 In order to make the embedded course list blend in nicely with your webpage you can choose a custom set of colors and set the font size. As for the colors there are general and more specific color rules which can be set overwriting the others, so you can extensively customize the look of your list.
@@ -82,7 +82,7 @@ For all color options the value is in hex notation (3 or 6 digits) e.g. `3f3` or
 Course proposal form to directly propose a course on Openki from your website.
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [here](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]].
 
 ## Embed code example:
 <details>
@@ -107,7 +107,7 @@ For general options and filters which can be used for all the frames see [here](
 A simple list of upcoming events grouped by date, useful for sidebars etc. Clicking on an event shows the event details and a link to the event details page on openki.net
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [here](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]].
 
 ### Style
 The same style options as described [here](https://github.com/Openki/Openki/wiki/Frames/#style) for the courselist can be used for the calendar frame too.
@@ -144,7 +144,7 @@ A classic and colorful timetable-like overview of events. Clicking on one of the
 Events are shown without dates if they take place in start-week and in any of the 3 following ones. if they start in one of the next 3 weeks they are shown with `start:<date>` if they appear only once they appear with `<date>` only.
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [here](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]].
 
 #### Startday
 - Param: `start`
@@ -200,7 +200,7 @@ Events that start later than a (automatic or manual) separator are shown with `<
 A simple list of upcoming events as event boxes. Clicking on an event opens a new tab with the event details page on openki.net
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [here](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]].
 
 #### Number of shown events
 - Param: `count`
@@ -238,7 +238,7 @@ For general options and filters which can be used for all the frames see [here](
 A simple list of upcoming events as event boxes grouped by day. Clicking on an event opens a new tab with the event details page on openki.net
 
 ## Options and filters
-For general options and filters which can be used for all the frames see [here](https://github.com/Openki/Openki/wiki/Queries).
+For general options and filters which can be used for all the frames see [[here|Queries]].
 
 ## Embed code example:
 <details>
