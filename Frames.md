@@ -8,7 +8,7 @@ For now we have the following views:
 - [Events](https://github.com/Openki/Openki/wiki/Frames#events) (event boxes)
 - [Week](https://github.com/Openki/Openki/wiki/Frames#week) (event boxes grouped by date)
 
-## Filters and other options
+#### Filters and other options
 With every frame you can use the filters and options described [[here|Queries]] to define what exactly you want to be shown.
 
 Additionally there's special options for some of the frame views which you can find below in the respective section.
@@ -18,13 +18,13 @@ Additionally there's special options for some of the frame views which you can f
 
 A simple list of courses, useful for sidebars etc. Clicking on a course shows the course description and a link to the course details page on openki.net
 
-## Options and filters
+#### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
-### Style
+#### Style
 In order to make the embedded course list blend in nicely with your webpage you can choose a custom set of colors and set the font size. See here: [[StyleQuerries]]
 
-## Embed code example:
+#### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
 
@@ -46,10 +46,10 @@ In order to make the embedded course list blend in nicely with your webpage you 
 
 Course proposal form to directly propose a course on Openki from your website.
 
-## Options and filters
+#### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
-## Embed code example:
+#### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
 
@@ -71,13 +71,13 @@ For general options and filters which can be used for all the frames see [[here|
 
 A simple list of upcoming events grouped by date, useful for sidebars etc. Clicking on an event shows the event details and a link to the event details page on openki.net
 
-## Options and filters
+#### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
-### Style
-The styling options described [[here|StyleQuerries]] can be used to customize the look of the calendar frame.
+#### Style
+In order to make the embedded calendar blend in nicely with your webpage, the styling options described [[here|StyleQuerries]] can be used to customize the look of the calendar frame.
 
-## Embed code example:
+#### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
 
@@ -94,7 +94,7 @@ The styling options described [[here|StyleQuerries]] can be used to customize th
 ```
 </details>
 
-## Screenshot:
+#### Screenshot:
 <details>
 <summary>Click here to show the screenshot</summary>
 
@@ -108,22 +108,22 @@ A classic and colorful timetable-like overview of events. Clicking on one of the
 
 Events are shown without dates if they take place in start-week and in any of the 3 following ones. if they start in one of the next 3 weeks they are shown with `start:<date>` if they appear only once they appear with `<date>` only.
 
-## Options and filters
+#### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
-#### Startday
+##### Startday
 - Param: `start`
 - Value: `YYYY-MM-DD`
 - Default: First day of current week (depending on locale)
 - Example: `openki.net/frame/schedule/?start=2038-02-03`
 
-#### Time interval
+##### Time interval
 - Param: `interval`
 - Value: Time in minutes
 - Default: `60`
 - Example: `openki.net/frame/schedule/?interval=120`
 
-#### Custom Time separators
+##### Custom Time separators
 - Param: `sep`
 - Value: Time(s) at which separators should be displayed as `HHMM`. Multiple values are accepted.
 - Default: None
@@ -131,7 +131,7 @@ For general options and filters which can be used for all the frames see [[here|
 
 Events that start later than a (automatic or manual) separator are shown with `<starttime>`.
 
-## Embed code example:
+#### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
 
@@ -152,7 +152,7 @@ Events that start later than a (automatic or manual) separator are shown with `<
 ```
 </details>
 
-## Screenshot:
+#### Screenshot:
 <details>
 <summary>Click here to show the screenshot</summary>
 
@@ -164,16 +164,16 @@ Events that start later than a (automatic or manual) separator are shown with `<
 
 A simple list of upcoming events as event boxes. Clicking on an event opens a new tab with the event details page on openki.net
 
-## Options and filters
+#### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
-#### Number of shown events
+##### Number of shown events
 - Param: `count`
 - Value: Number of events to be shown
 - Default: `6`
 - Example: `openki.net/frame/events/?count=20`
 
-## Embed code example:
+#### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
 
@@ -190,7 +190,7 @@ For general options and filters which can be used for all the frames see [[here|
 ```
 </details>
 
-## Screenshot:
+#### Screenshot:
 <details>
 <summary>Click here to show the screenshot</summary>
 
@@ -202,10 +202,10 @@ For general options and filters which can be used for all the frames see [[here|
 
 A simple list of upcoming events as event boxes grouped by day. Clicking on an event opens a new tab with the event details page on openki.net
 
-## Options and filters
+#### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
-## Embed code example:
+#### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
 
