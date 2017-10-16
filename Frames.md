@@ -1,8 +1,8 @@
 With our views especially made for [iframes](https://en.wikipedia.org/wiki/HTML_element#Frames) you can easily embed Openki into your own webpage.
 
 For now we have the following views:
-- [Courselist](https://github.com/Openki/Openki/wiki/Frames#courselist) (a list of courses)
-- [Propose](https://github.com/Openki/Openki/wiki/Frames#propose) (directly propose a course on Openki)
+- [Courselist](https://github.com/Openki/Openki/wiki/Frames#courselist) (simple list of courses)
+- [Propose](https://github.com/Openki/Openki/wiki/Frames#propose) (easily propose a course on Openki)
 - [Calendar](https://github.com/Openki/Openki/wiki/Frames#calendar) (a list of events grouped by date)
 - [Schedule](https://github.com/Openki/Openki/wiki/Frames#schedule) (a classic timetable-like overview of events)
 - [Events](https://github.com/Openki/Openki/wiki/Frames#events) (event boxes)
