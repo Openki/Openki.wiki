@@ -49,6 +49,12 @@ Course proposal form to directly propose a course on Openki from your website.
 #### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
+##### Needed roles
+- Param: `neededRoles`
+- Value: One or more roles which are needed (for now you can choose `host` and `mentor`)
+- Default: `mentor`
+- Example: `openki.net/frame/propose?neededRoles=host`
+
 #### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
