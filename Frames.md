@@ -55,6 +55,12 @@ For general options and filters which can be used for all the frames see [[here|
 - Default: `mentor`
 - Example: `openki.net/frame/propose?neededRoles=host`
 
+##### Number of courses shown
+- Param: `count`
+- Value: Number of courses to be shown at first
+- Default: 5
+- Example: `openki.net/frame/propose?count=10`
+
 #### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
