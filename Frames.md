@@ -22,7 +22,7 @@ A simple list of courses, useful for sidebars etc. Clicking on a course shows th
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
 #### Style
-In order to make the embedded course list blend in nicely with your webpage you can choose a custom set of colors and set the font size. See here: [[StyleQuerries]]
+In order to make the embedded course list blend in nicely with your webpage you can choose a custom set of colors and set the font size. See here: [[Style queries]]
 
 #### Embed code example:
 <details>
