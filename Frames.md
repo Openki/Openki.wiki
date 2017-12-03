@@ -87,7 +87,7 @@ A simple list of upcoming events grouped by date, useful for sidebars etc. Click
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
 #### Style
-In order to make the embedded calendar blend in nicely with your webpage, the styling options described [[here|StyleQuerries]] can be used to customize the look of the calendar frame.
+In order to make the embedded calendar blend in nicely with your webpage, the styling options described [[here|Style queries]] can be used to customize the look of the calendar frame.
 
 #### Embed code example:
 <details>
