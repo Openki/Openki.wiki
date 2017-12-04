@@ -21,6 +21,12 @@ A simple list of courses, useful for sidebars etc. Clicking on a course shows th
 #### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
 
+##### Number of courses shown
+- Param: `count`
+- Value: Number of courses to be shown at first
+- Default: 5
+- Example: `openki.net/frame/courselist?count=10`
+
 #### Style
 In order to make the embedded course list blend in nicely with your webpage you can choose a custom set of colors and set the font size. See here: [[Style queries]]
 
@@ -55,12 +61,6 @@ For general options and filters which can be used for all the frames see [[here|
 - Default: `mentor`
 - Example: `openki.net/frame/propose?neededRoles=host`
 
-##### Number of courses shown
-- Param: `count`
-- Value: Number of courses to be shown at first
-- Default: 5
-- Example: `openki.net/frame/propose?count=10`
-
 #### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
@@ -85,6 +85,12 @@ A simple list of upcoming events grouped by date, useful for sidebars etc. Click
 
 #### Options and filters
 For general options and filters which can be used for all the frames see [[here|Queries]].
+
+##### Number of events shown
+- Param: `count`
+- Value: Number of events to be shown at first
+- Default: 200
+- Example: `openki.net/frame/calendar?count=10`
 
 #### Style
 In order to make the embedded calendar blend in nicely with your webpage, the styling options described [[here|Style queries]] can be used to customize the look of the calendar frame.
