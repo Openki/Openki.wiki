@@ -133,7 +133,7 @@ For general options and filters which can be used for all the frames see [[here|
 - Param: `start`
 - Value: `YYYY-MM-DD`
 - Default: First day of current week (depending on locale)
-- Example: `openki.net/frame/schedule/?start=2038-02-03`
+- Example: `openki.net/frame/schedule/?start=2018-02-03`
 
 ##### Time interval
 - Param: `interval`
