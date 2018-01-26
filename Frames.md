@@ -61,6 +61,13 @@ For general options and filters which can be used for all the frames see [[here|
 - Default: `mentor`
 - Example: `openki.net/frame/propose?neededRoles=host`
 
+##### Internal
+Needs a group id to be passed too.
+- Param: `internal`
+- Value: `1` (for true) or anything else for false
+- Default: `false`
+- Example: `openki.net/frame/propose?group=90aa41f3&internal=1`
+
 #### Embed code example:
 <details>
   <summary>Click here to show the code snippet</summary>
