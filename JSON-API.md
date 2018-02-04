@@ -22,11 +22,8 @@ Query: https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
 			'coordinates':      [8.55952, 47.41030]   // attention: long, lat
 		}
 	}
-	'tags':              ['TransitionZH', 'food', 'rawfood']
 }
 ```
-filter by tags: `all` tags have to fit (if `any` is needed additionally : please crate an issue)
-there are more fields sent but they can still change.
 </p>
 
 </details>
