@@ -12,9 +12,9 @@ There are 3 main sections, directed at different use-cases:
 * [[Dev Setup]]
 * [[Automated Tests|testing]]
 * [[Naming and Syntax Convention]]
-* [[Modules]] - explained (Intro,Translations,Editor,Comments..)
+* [[Modules]] - explained (Intro, Translations, Editor, Comments..)
 * [[Useful stuff]] - working with meteor & openki
-* [[Styling Openki]] - all about working on the style
+* [[Styles]] - all about working on the style
 * [[Future]] - thoughts about further development (the abstract layer)
 
 # Docs for admins:
