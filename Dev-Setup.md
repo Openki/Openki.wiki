@@ -7,16 +7,19 @@ You need the [Meteor](https://meteor.com) development environment to run Openki.
 - `bin/install-hooks` _this adds a few git hooks which are useful for our development workflow_
 - Run `meteor npm install`
 - Run `meteor npm run dev` _this starts meteor on the default port 3000_ 
-- Browse to [localhost:3000](http://localhost:3000/) (admin: `greg`/`greg`, any other visible user has pwd `greg` as well)
+- Browse to [localhost:3000](http://localhost:3000/)
 
-## Useful stuff
-### Inspecting a mobile device
-In order to read the console logs/errors produced by a browser on a mobile device the setup describe [here](https://stackoverflow.com/questions/13330221/how-can-i-inspect-element-in-a-android-browser#answer-24920560) can be of great use. It uses the node.js package [weinre](https://www.npmjs.com/package/weinre) and is setup very easily.
+## Fixtures
+When running the app with `meteor npm run dev` the system will start to load test-data into the collection (when starting with an empty db).
 
-The mentioned script can be added for debugging purposes to [`head.html`](https://github.com/Openki/Openki/blob/dev/client/head.html) so it looks like this:
-```html
-<head>
-  <!-- <meta>, <noscript> etc... -->
-  <script src="http://YOUR.IP.ADDRESS.HERE:8080/target/target-script-min.js#anonymous"></script>
-</head>
-```
+### Users
+All Users enrolled in any loaded test-data get created.
+
+#### Passwords 
+You can log in with every test-user. The password is `greg` for all of them.
+For example: 
+- username: `Lucy`
+- password: `greg`
+
+##### Admins
+`greg`, `FeeLing` and `IvanZ` are superusers. This can be set in the according settings._setup_.json file, e.g. [settings.dev.json](https://github.com/Openki/Openki/blob/dev/settings.dev.json).
