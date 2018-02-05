@@ -9,7 +9,6 @@ There are 3 main sections, directed at different use-cases:
 🌞 [[Submissions]] are warmly welcome. To submit a change, fork this repo, commit your changes, and send us a pull request. In the interest of having a open and welcoming environment for everyone, we agreed on our [[Code of Conduct]]. By participating in this project you agree to abide by its terms.
 
 * [[Dev Setup]]
-* [[Data model]]
 * [[General manual testing infos|General testing infos]]
 * [[Automated Tests|testing]]
 * [[Naming and Syntax Convention]]
