@@ -2,7 +2,7 @@
 
 There are 3 main sections, directed at different use-cases:
 - [Docs for developers](https://github.com/Openki/Openki/wiki#docs-for-developers) (How Openki is built, how to contribute, useful tipps & tricks)
-- [Docs for admins](https://github.com/Openki/Openki/wiki#docs-for-admins) (How to embed Openki, Infoscreens, API, Translations)
+- [Docs for web-admins](https://github.com/Openki/Openki/wiki#docs-for-web-admins) (How to embed Openki, Infoscreens, API, Translations)
 - [Docs for sysadmins](https://github.com/Openki/Openki/wiki#docs-for-sysadmins) (Setting up the app, maintaining, deploying)
 - [[Security]]
 
@@ -17,7 +17,7 @@ There are 3 main sections, directed at different use-cases:
 * [[Styles]] - all about working on the style
 * [[Future]] - thoughts about further development (the abstract layer)
 
-# Docs for admins:
+# Docs for web-admins:
 Useful stuff for website administrators using Openki.
 
 ## Views
