@@ -1,6 +1,7 @@
+The JSON-API is available under `https://openki.net/api/0/json/`. There are three endpoints: `groups`, `venues`, and `events`.
 
 ## Groups
-Query: https://openki.net/api/0/json/groups
+Query URL: https://openki.net/api/0/json/groups
 
 <details>
   <summary> Data-structure of return: (click here) </summary>
@@ -62,6 +63,7 @@ These are the most used filters:
 
 </details>
 
+</details>
 
 <details>
   <summary> Reply (click here) </summary>
@@ -106,8 +108,8 @@ These are the most used filters:
 ```
 </details>
 
-</details>
-### Sorting
+
+## Sorting
 
 Results can be sorted by including a `sort` parameter. The sort parameter is a string of comma-separated field-names. If the first field compares equal for two entries, they are sorted by the second field, then the third, and so on. A hyphen in front of a field name causes descending sort on that field. Examples:
 
@@ -115,7 +117,7 @@ Results can be sorted by including a `sort` parameter. The sort parameter is a s
 - `sort=start,duration`: Order events by start time, put longer events after shorter ones if they start at the same time.
 - `sort=-start`: sort by start time, last first.
 
-### Limiting and Pagination
+## Limiting and Pagination
 
 The parameter `limit` allows you to limit the amount of results returned. The preset and maximum value is `limit=100`. To return a different part of the list than the start, add a `skip` parameter. Naturally, preset is `skip=0`. To get the second page you would pass `limit=20&skip=20`, and `limit=20&skip=40` for the third page.
 
