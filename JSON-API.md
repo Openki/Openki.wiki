@@ -1,7 +1,6 @@
 
 ## Groups
-not deployed yet...
-Query: https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
+Query: https://sandbox.openki.net/api/0/json/groups
 
 <details>
   <summary> Data-structure of return: (click here) </summary>
@@ -10,13 +9,13 @@ Query: https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
 ```javascript
 {
 	'_id':              'GroupName',
-	'sourceLink':       'https://openki.net/group/ID/GroupName',   // where we get the data from
+	'sourceLink':       'https://openki.net/group/ID/GroupName',   // link to the page on Openki
 	'name':             'GroupName',
 	'claim':            'We are the champions',
 	'description':      'We bla bla bla bla bla bla bla bla bla bla bla bla bla bla',
 	'webLink':          'http://example.com',
 	'logo':             '/zurich/groups/ReTake.png',        // or 'https://GroupName.com/data/imgs/logo.png'
-	'venue':            {                              // what if someone would like multiple locations?
+	'venue':            {
 		'loc':              {
 			'type':'Point',
 			'coordinates':      [8.55952, 47.41030]   // attention: long, lat
@@ -30,8 +29,7 @@ Query: https://sandbox.openki.net/api/0/json/groups?tags=TransitionZH,education
 
 ## Events
 
-Query: `https://staging.openki.net/api/0/json/events?group=group_Id&start=
-
+Query: `https://staging.openki.net/api/0/json/events
 <details>
   <summary> filter options: (click here)  </summary>
   <p>
