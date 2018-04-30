@@ -5,12 +5,8 @@ The JSON-API is available under `https://openki.net/api/0/json/`. There are thre
 The last finished event in region Zürich:
 https://openki.net/api/0/json/events?before=now&limit=1&region=wvoJEz0eSerrAJ
 
-Get the 10 next-up event organised by ASZ:
+Get the 10 next events organised by ASZ:
 https://openki.net/api/0/json/events?after=now&limit=10&group=90aa41f3
-
-
-
-
 
 ## Groups
 Query URL: https://openki.net/api/0/json/groups
