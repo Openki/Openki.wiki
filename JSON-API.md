@@ -106,6 +106,7 @@ These are the most used filters:
 ```
 </details>
 
+</details>
 ### Sorting
 
 Results can be sorted by including a `sort` parameter. The sort parameter is a string of comma-separated field-names. If the first field compares equal for two entries, they are sorted by the second field, then the third, and so on. A hyphen in front of a field name causes descending sort on that field. Examples:
