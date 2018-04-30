@@ -1,6 +1,6 @@
 
 ## Groups
-Query: https://sandbox.openki.net/api/0/json/groups
+Query: https://openki.net/api/0/json/groups
 
 <details>
   <summary> Data-structure of return: (click here) </summary>
@@ -29,7 +29,7 @@ Query: https://sandbox.openki.net/api/0/json/groups
 
 ## Events
 
-Query: `https://staging.openki.net/api/0/json/events
+Query: `https://openki.net/api/0/json/events
 <details>
   <summary> filter options: (click here)  </summary>
   <p>
