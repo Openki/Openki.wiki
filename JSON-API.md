@@ -62,7 +62,6 @@ These are the most used filters:
 
 </details>
 
-</details>
 
 <details>
   <summary> Reply (click here) </summary>
@@ -105,6 +104,7 @@ These are the most used filters:
 	}]
 }
 ```
+</details>
 
 ### Sorting
 
