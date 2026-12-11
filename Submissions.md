@@ -1,1 +1,0 @@
-Please add [[tests|testing]] when coding a new feature
