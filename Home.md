@@ -1,48 +1,5 @@
-📖 This Wiki is for **technical documentation**. The full project documentation can be found here: [about.openki.net](http://about.openki.net)
+We moved to GitLab 💔 
 
-There are 3 main sections, directed at different use-cases:
-- [Docs for developers](https://github.com/Openki/Openki/wiki#docs-for-developers) (How Openki is built, how to contribute, useful tipps & tricks)
-- [Docs for web-admins](https://github.com/Openki/Openki/wiki#docs-for-web-admins) (How to embed Openki, Infoscreens, API, Translations)
-- [Docs for sysadmins](https://github.com/Openki/Openki/wiki#docs-for-sysadmins) (Setting up the app, maintaining, deploying)
-- [[Security]]
+This GitHub project is a Read-only mirror of https://gitlab.com/Openki/Openki. 
 
-# Docs for developers:
-🌞 [[Submissions]] are warmly welcome. To submit a change, fork this repo, commit your changes, and send us a pull request. In the interest of having a open and welcoming environment for everyone, we agreed on our [[Code of Conduct]]. By participating in this project you agree to abide by its terms.
-
-* [[Dev Setup]]
-* [[Automated Tests|testing]]
-* [[Naming and Syntax Convention]]
-* [[Modules]] - explained (Intro, Translations, Editor, Comments..)
-* [[Useful stuff]] - working with meteor & openki
-* [[Styles]] - all about working on the style
-* [[Future]] - thoughts about further development (the abstract layer)
-
-# Docs for web-admins:
-Useful stuff for website administrators using Openki.
-
-## Views
-There are several views for a variety of usecases   
-* [[Infoscreens]] (kiosk-views)
-* [[Frames]]  (embeding, iframes...)
-
-## APIs
-* [[Calendar interface|Calendar-export]] iCal (for any other website or calendar application)
-* [[JSON interface|JSON-API]]
-
-## Queries
-* [[Query options and filters]]: Filter `regions` `groups` and stuff in URLs / Links
-
-## Translation
-* [[Translations]] with [`meteor-messageformat`](https://github.com/gadicc/meteor-messageformat) (i18n)
-
-# Docs for sysadmins:
-
-* [[Setup]]
-* [[Deploying using Meteor-up|deploy_using_mup]]
-* [[Config Files|Config_files]]
-* [[Migrating db|Migrating_db]]  (deployed to meteor.com)
-* [[Removing obsolete translations]]
-* [[Watching Openki Log]]
-
-# Security
-* [[Security]]
+[Development](https://gitlab.com/Openki/Openki), [issues](https://gitlab.com/Openki/Openki/-/work_items) and [merge requests](https://gitlab.com/Openki/Openki/-/merge_requests) and the [wiki](https://gitlab.com/Openki/Openki/-/wikis/home) are on GitLab.
